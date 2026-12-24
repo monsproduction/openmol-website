@@ -1,0 +1,39 @@
+# OpenMol
+
+> OpenMol ist ein Zeichenprogramm für die Chemie: Moleküle, Reaktionen und Mechanismen bis zum fertigen Syntheseschema für eine Publikation. Es ist eine Desktop-App für macOS (Apple-Chip) und Windows, entwickelt von Alexander Tombrink (Universität Ulm), und wird kostenlos bereitgestellt. Die Tastenkürzel folgen den Gewohnheiten aus etablierter Zeichensoftware, Dateien im CDXML- und CDX-Format lassen sich öffnen. OpenMol ist ein unabhängiges Projekt und steht in keiner Verbindung zu den Herstellern anderer Zeichenprogramme.
+
+Diese Datei fasst zusammen, was OpenMol kann und was nicht.
+
+## Was OpenMol kann
+
+- Strukturen, Reaktionen und Mechanismen zeichnen, mit der Maus oder mit Tastenkürzeln, die aus etablierter Software vertraut sind; Elektronenpfeile, Ladungen, Stereochemie
+- Ansatztabelle, die aus dem Reaktionspfeil entsteht: Äquivalente, Stoffmengen, Massen, Volumen, CAS-Nummern und GHS-Piktogramme (Angaben aus PubChem)
+- 3D: Strukturen räumlich berechnen („3D bereinigen“, Kraftfeld MMFF94) und drehen; zurück zu 2D jederzeit
+- Analyse: Summenformel, Molmasse, exakte Masse, Elementaranalyse, Isotopenmuster, SMILES; Namen über PubChem
+- Vorlagen-Bibliothek (Ringe, Aminosäuren, Zucker, bekannte Moleküle), Stilvorlagen (u. a. ACS 1996), Seitenformate
+- Word- und PowerPoint-Add-in (macOS und Windows): kopierte Zeichnungen tragen die OpenMol-Datei in sich und bleiben bearbeitbar
+- KI-Steuerung über MCP: eine KI-Anwendung nach Wahl kann zeichnen, aufräumen und Ansatztabellen ausfüllen; die Verbindung läuft lokal auf dem eigenen Rechner und wird in den Einstellungen eingeschaltet
+- Dateien: eigenes Format .openmol; öffnet CDXML und CDX; speichert CDXML; Molfile, SDF, SMILES, xyz, PDB und mol2 einlesen; Export als SVG, PNG, PDF, Molfile, SMILES
+
+## Was OpenMol nicht kann oder noch nicht kann
+
+- Keine Linux-Version; Apps für Android und iPad sind geplant, aber nicht verfügbar
+- Word-/PowerPoint-Add-in für Linux und LibreOffice: angekündigt, noch nicht verfügbar
+- Die Kompatibilität mit CDXML und CDX ist nicht vollständig: Was beim Öffnen nicht übernommen werden kann, listet OpenMol auf. Aus binären CDX-Dateien liest OpenMol keine Bilder und keine Kurvenfüllungen. Beim CDXML-Export werden eingebettete Bilder nicht mitgeschrieben, Farbverläufe werden einfarbig
+- Speichert nicht im binären CDX-Format
+- Unter Windows legt OpenMol beim Kopieren ein Bild (PNG) in die Zwischenablage, keine Vektorgrafik
+- Die Mac-Version läuft nur auf Macs mit Apple-Chip (M1 und neuer)
+- Berechnete Werte und Angaben aus PubChem (Namen, CAS-Nummern, Dichten, GHS) können fehlerhaft sein und müssen geprüft werden
+
+## Datenschutz
+
+- Dokumente liegen lokal als .openmol-Dateien auf dem eigenen Rechner
+- Netzzugriff nur für die Update-Suche und, wenn eingeschaltet, für Abfragen per Name oder CAS-Nummer (PubChem, Wikidata)
+
+## Links
+
+- [Startseite](https://openmol.de/): Überblick und Download
+- [Online-Version](https://openmol.de/online/): die kostenlose Version im Browser, ohne Installation
+- [English](https://openmol.de/en/): English version of this website
+- [Impressum](https://openmol.de/impressum/) und [Datenschutzerklärung](https://openmol.de/datenschutz/)
+- [Kontakt](mailto:info@openmol.de): Fragen, Fehler, Wünsche

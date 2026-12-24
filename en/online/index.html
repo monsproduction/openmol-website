@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenMol online – draw chemical structures in your browser</title>
+<meta name="description" content="OpenMol right in your browser: draw chemical structures, reactions and mechanisms, with no installation.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2f6be3">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpenMol">
+<meta property="og:title" content="OpenMol online – draw chemical structures in your browser">
+<meta property="og:description" content="OpenMol right in your browser: draw chemical structures, reactions and mechanisms, with no installation.">
+<meta property="og:image" content="https://openmol.de/img/og-vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Anthracene with a rainbow colour gradient and a yellow glow effect, drawn with OpenMol">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://openmol.de/en/online/">
+<link rel="alternate" hreflang="en" href="https://openmol.de/en/online/">
+<link rel="alternate" hreflang="de" href="https://openmol.de/online/">
+<link rel="alternate" hreflang="x-default" href="https://openmol.de/online/">
+<meta property="og:url" content="https://openmol.de/en/online/">
+<meta property="og:locale" content="en_GB">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+/* Schriften liegen auf dem eigenen Server (SIL Open Font License, siehe /fonts/OFL-*.txt) – kein Abruf bei Google */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600 700;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/source-serif-4-latin-500-normal.woff2) format('woff2')}
+/* Bereiche, die das Skript der Seite selbst füllt, und gesperrte Knöpfe */
+button:disabled{opacity:.55;cursor:not-allowed !important}
+[data-trial-status]{margin:14px 0 0;padding:12px 14px;border-radius:9px;font-size:14px;line-height:1.5;background:#f0f5fd;border:1px solid #cfd8ea;color:#0f1f4d}
+[data-trial-status][data-kind=ok]{background:#e9f6ee;border-color:#b5dcc4;color:#14532d}
+[data-trial-status][data-kind=error]{background:#fdeeea;border-color:#f3c3b8;color:#7c2413}
+[hidden]{display:none !important}
+</style>
+<style>
+html,body{height:100%}
+body{margin:0;background:#fefdfe;overflow:hidden}
+</style>
+<script>
+try {
+  var KEY = 'openmol:settings', MERKER = 'website-openmol-sprache', LANG = 'en'
+  var s = JSON.parse(localStorage.getItem(KEY) || 'null'), m = localStorage.getItem(MERKER)
+  if (!s || !m || s.uiLang === m) {
+    if (!s || s.uiLang !== LANG) localStorage.setItem(KEY, JSON.stringify(Object.assign({}, s, { uiLang: LANG, decimal: LANG === 'de' ? ',' : '.' })))
+    localStorage.setItem(MERKER, LANG)
+  }
+} catch (e) {}
+</script>
+</head>
+<body>
+<div id="seite">
+<div id="top" lang="en" style="background:#f6f8fc;color:#0f1f4d;font-family:'Inter',system-ui,sans-serif;font-size:15px;line-height:1.5;width:100%;height:100vh;height:100dvh;display:flex;flex-direction:column">
+
+<main style="flex:1;min-height:0;display:flex;flex-direction:column">
+<h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">OpenMol online: draw chemical structures in your browser</h1>
+<div id="app" role="region" aria-label="OpenMol online version" style="flex:1;min-height:0;background:#fefdfe"><iframe src="/online/app/" title="OpenMol" loading="eager" onload="this.focus()" allow="clipboard-read; clipboard-write" style="display:block;width:100%;height:100%;border:0"></iframe></div>
+</main>
+
+</div>
+</div>
+
+</body>
+</html>

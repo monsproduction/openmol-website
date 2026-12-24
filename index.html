@@ -3,116 +3,1256 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OpenMol</title>
-<meta name="description" content="OpenMol – der neue Benchmark zum Zeichnen von chemischen Strukturen und Reaktionen.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>OpenMol – Chemische Strukturen zeichnen · kostenlos für Mac, Windows und Browser</title>
+<meta name="description" content="Kostenloses Programm zum Zeichnen chemischer Strukturen, Reaktionen und Mechanismen – mit Ansatztabelle, 3D-Modus und Unterstützung für CDXML- und CDX-Dateien.">
+<meta name="robots" content="index, follow">
 <meta name="theme-color" content="#2f6be3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OpenMol">
-<meta property="og:locale" content="de_DE">
-<meta property="og:url" content="https://openmol.de/">
-<meta property="og:title" content="OpenMol">
-<meta property="og:description" content="OpenMol – der neue Benchmark zum Zeichnen von chemischen Strukturen und Reaktionen.">
+<meta property="og:title" content="OpenMol – Chemische Strukturen zeichnen · kostenlos für Mac, Windows und Browser">
+<meta property="og:description" content="Kostenloses Programm zum Zeichnen chemischer Strukturen, Reaktionen und Mechanismen – mit Ansatztabelle, 3D-Modus und Unterstützung für CDXML- und CDX-Dateien.">
 <meta property="og:image" content="https://openmol.de/img/og-vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Anthracen mit Farbverlauf in Regenbogenfarben und gelbem Leuchteffekt, gezeichnet mit OpenMol">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "OpenMol",
+   "url": "https://openmol.de/",
+   "applicationCategory": "DesignApplication",
+   "applicationSubCategory": "Chemie-Zeichenprogramm",
+   "operatingSystem": "macOS, Windows, Webbrowser",
+   "inLanguage": "de",
+   "description": "Kostenloses Programm zum Zeichnen chemischer Strukturen, Reaktionen und Mechanismen – mit Ansatztabelle, 3D-Modus und Unterstützung für CDXML- und CDX-Dateien.",
+   "featureList": [
+    "Strukturen, Reaktionen und Mechanismen zeichnen",
+    "Ansatztabelle mit GHS-Piktogrammen",
+    "3D-Modus",
+    "CDXML- und CDX-Dateien öffnen, als CDXML speichern",
+    "Import per Name oder CAS-Nummer über PubChem",
+    "Word-Add-in",
+    "KI-Anbindung über MCP"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Alexander Tombrink",
+    "affiliation": {
+     "@type": "CollegeOrUniversity",
+     "name": "Universität Ulm"
+    }
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Welche Dateiformate unterstützt OpenMol?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "OpenMol öffnet CDXML und CDX, speichert CDXML, öffnet und speichert Molfile, liest SMILES und exportiert SVG, PNG und PDF. Strukturen lassen sich außerdem per Name oder CAS-Nummer über PubChem einfügen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kann ich meine vorhandenen Zeichnungen weiterverwenden?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. OpenMol öffnet Dateien im CDXML- und CDX-Format, die viele Arbeitskreise seit Jahren nutzen, und speichert als CDXML. Zeichnungen aus etablierter Software lassen sich in der Desktop-App auch direkt über die Zwischenablage einfügen. OpenMol ist ein unabhängiges Projekt und steht in keiner Verbindung zu den Herstellern anderer Zeichenprogramme."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Auf welchen Systemen läuft OpenMol?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Als Desktop-Programm auf macOS und Windows. Zusätzlich gibt es eine Online-Version, die direkt im Browser läuft."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie funktioniert die KI-Anbindung?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "OpenMol stellt eine MCP-Schnittstelle bereit. Jede kompatible KI-Anwendung kann darüber zeichnen, aufräumen und Ansatztabellen ausfüllen. Die Verbindung läuft lokal auf dem eigenen Rechner und wird in den Einstellungen eingeschaltet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wo liegen meine Dokumente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In der Desktop-Version liegen deine Dokumente lokal als .openmol-Dateien auf deinem Rechner. Ins Netz geht OpenMol nur für die Update-Suche und, wenn du die Online-Dienste einschaltest, für Abfragen per Name oder CAS-Nummer (PubChem, Wikidata)."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="canonical" href="https://openmol.de/">
+<link rel="alternate" hreflang="de" href="https://openmol.de/">
+<link rel="alternate" hreflang="en" href="https://openmol.de/en/">
+<link rel="alternate" hreflang="x-default" href="https://openmol.de/">
+<meta property="og:url" content="https://openmol.de/">
+<meta property="og:locale" content="de_DE">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-/* Schriften lokal eingebunden (SIL Open Font License, siehe fonts/OFL-*.txt) */
-@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/source-serif-4-latin-500-normal.woff2) format('woff2')}
-html,body{margin:0;height:100%}
-body{background:#f0f5fd;color:#0f1f4d;font-family:'Inter',system-ui,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
-.page{min-height:100vh;display:flex;flex-direction:column}
-.wrap{max-width:1360px;margin:0 auto;padding:0 32px;width:100%;box-sizing:border-box}
-header{background:#fefdfe;border-bottom:1px solid #dfe5f1}
-header .wrap{height:60px;display:flex;align-items:center;gap:10px}
-.brand{font-size:20px;font-weight:600;letter-spacing:-0.01em}
-main{flex:1;display:flex;align-items:center;padding:56px 0}
-.hero{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:36px 48px;align-items:start}
-.hero-head{grid-column:1 / -1}
-.eyebrow{margin:0 0 14px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#153a9f;letter-spacing:.02em}
-.dot{width:8px;height:8px;border-radius:50%;background:#fd614b;display:inline-block}
-h1{margin:0;font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:clamp(36px,4.9vw,70px);line-height:1.06;letter-spacing:-0.025em}
-.teaser{margin:0;padding-top:4px;border-top:2px solid #fd614b;max-width:30em;font-size:20px;line-height:1.5;color:#566079}
-.teaser strong{display:block;margin-top:16px;color:#0f1f4d;font-weight:600}
-/* App-Fenster wie auf der Startseite */
-.app{background:#fefdfe;border:1px solid #cfd8ea;border-radius:12px;box-shadow:0 1px 2px rgba(15,31,77,.06),0 18px 48px -24px rgba(15,31,77,.3);overflow:hidden}
-.app-bar{display:flex;align-items:center;gap:7px;padding:0 14px;height:36px;background:#f6f8fc;border-bottom:1px solid #dfe5f1}
-.app-bar .b{width:10px;height:10px;border-radius:50%;background:#cfd8ea}
-.app-tab{margin-left:12px;padding:5px 14px;background:#fefdfe;border:1px solid #dfe5f1;border-bottom:none;border-radius:7px 7px 0 0;font-size:12px;font-weight:600;align-self:flex-end;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.app-body{display:flex}
-.tools{width:44px;flex:none;background:#f6f8fc;border-right:1px solid #dfe5f1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0}
-.tools span{width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px;color:#566079}
-.tools span.on{background:#2f6be3}
-.canvas{flex:1;min-width:0;padding:16px 18px 14px}
-.canvas img{display:block;width:100%;height:auto}
-.canvas img + img{margin-top:8px}
-footer{border-top:1px solid #dfe5f1;background:#fefdfe}
-footer .wrap{padding-top:18px;padding-bottom:18px;font-size:12.5px;line-height:1.55;color:#566079}
+/* Schriften liegen auf dem eigenen Server (SIL Open Font License, siehe /fonts/OFL-*.txt) – kein Abruf bei Google */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600 700;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/source-serif-4-latin-500-normal.woff2) format('woff2')}
+/* Bereiche, die das Skript der Seite selbst füllt, und gesperrte Knöpfe */
+button:disabled{opacity:.55;cursor:not-allowed !important}
+[data-trial-status]{margin:14px 0 0;padding:12px 14px;border-radius:9px;font-size:14px;line-height:1.5;background:#f0f5fd;border:1px solid #cfd8ea;color:#0f1f4d}
+[data-trial-status][data-kind=ok]{background:#e9f6ee;border-color:#b5dcc4;color:#14532d}
+[data-trial-status][data-kind=error]{background:#fdeeea;border-color:#f3c3b8;color:#7c2413}
+[hidden]{display:none !important}
+</style>
+<style>
+body{margin:0;background:#fefdfe;-webkit-font-smoothing:antialiased}
+a{color:#153a9f}a:hover{color:#2f6be3}
+a:focus-visible,button:focus-visible{outline:2px solid #2f6be3;outline-offset:2px}
+a.btn-p:hover{background:#2459c9 !important;color:#fff !important}
+a.btn-s:hover{background:#f0f5fd !important;color:#153a9f !important}
+a.btn-c:hover{background:#ff7a66 !important;color:#0f1f4d !important}
+a.btn-w:hover{background:rgba(255,255,255,.12) !important;color:#fff !important}
+.news-liste{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.news{margin:0;background:#fefdfe;border:1px solid #dfe5f1;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.news-bild{display:block;width:100%;height:180px;object-fit:contain;background:#fefdfe;border-bottom:1px solid #dfe5f1;padding:12px;box-sizing:border-box}
+.news-text{padding:16px 18px 18px}
+.news time{font-size:12.5px;font-weight:600;color:#153a9f;letter-spacing:.02em}
+.news h3{margin:4px 0 0;font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:20px;line-height:1.25;letter-spacing:-0.01em}
+.news p{margin:8px 0 0;font-size:14.5px;line-height:1.5;color:#566079}
+@media (max-width:900px){.news-liste{grid-template-columns:minmax(0,1fr) !important}}
+a.nv{color:#0f1f4d;text-decoration:none}a.nv:hover{color:#2f6be3}
+a.fl{color:#c9daf8;text-decoration:none}a.fl:hover{color:#fff}
+button{font-family:inherit}
+button.tb:hover{border-color:#153a9f !important}
+button.fq:hover{background:#f6f8fc !important}
+p,li{text-align:left;-webkit-hyphens:none;hyphens:none}
+.wrap{max-width:1360px;margin:0 auto;padding:0 32px}
+.sec{margin:0;font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:30px;line-height:1.15;letter-spacing:-0.015em}
+.cd{background:#fefdfe;border:1px solid #dfe5f1;border-radius:14px;padding:20px;box-sizing:border-box;min-width:0}
+.cd h3{margin:0;font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:21px;line-height:1.2;letter-spacing:-0.01em}
+.cd p{margin:8px 0 0;font-size:14.5px;line-height:1.5;color:#566079}
+.nl p,.nl li{text-align:left}
+.kk{font-size:11.5px;font-weight:600;letter-spacing:.06em;color:#153a9f;margin-bottom:6px}
+ul.ck{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:5px;font-size:14px;line-height:1.4}
+ul.ck li{position:relative;padding-left:22px}
+ul.ck li::before{content:"";position:absolute;left:3px;top:4px;width:5px;height:9px;border:solid #2f6be3;border-width:0 2px 2px 0;transform:rotate(40deg)}
+.shot{display:block;width:100%;height:auto;background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:10px;box-sizing:border-box}
+table.st{border-collapse:collapse;width:100%}
+table.st th,table.st td{padding:6px 8px;border-bottom:1px solid #dfe5f1;text-align:left;vertical-align:middle}
+table.st th{font-weight:600;color:#566079;font-size:12px}
+.num{font-variant-numeric:tabular-nums}
+.pill{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:999px;background:#fefdfe;border:1px solid #cfd8ea;font-size:13px;font-weight:500}
+.ico{flex:none;width:36px;height:36px;border-radius:9px;background:#f0f5fd;display:flex;align-items:center;justify-content:center}
+.grid12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
 @media (max-width:900px){
-.wrap{padding:0 16px}
-main{padding:36px 0}
-.hero{grid-template-columns:minmax(0,1fr);gap:24px}
-h1{font-size:36px}
-.teaser{font-size:16px}
-.tools{display:none}
-.canvas{padding:12px}
+.wrap{padding:0 16px !important}
+header .wrap{height:auto !important;flex-wrap:wrap;padding-top:10px !important;padding-bottom:10px !important}
+header nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap !important;white-space:nowrap;padding-bottom:4px}
+header .kopf-aktion{gap:12px !important}
+header .kopf-aktion .nv{display:none}
+header nav{gap:6px 12px !important;font-size:14px !important;justify-content:space-between}
+#top main [style*="grid-template-columns"],#top footer [style*="grid-template-columns"],#top .grid12{grid-template-columns:minmax(0,1fr) !important}
+#top main [style*="grid-column"]{grid-column:auto !important}
+#top main [style*="height:400px"]{height:auto !important}
+#top h1{font-size:36px !important}
+#top .sec{font-size:25px !important}
+#top p,#top li{text-align:left !important}
+#top footer nav{justify-content:flex-start !important}
 }
 </style>
 </head>
 <body>
-<div class="page">
+<div id="seite">
+<div id="top" lang="de" style="background:#fefdfe;color:#0f1f4d;font-family:'Inter',system-ui,sans-serif;font-size:15px;line-height:1.5;width:100%">
 
-<header>
-<div class="wrap">
-<svg width="32" height="32" viewBox="100 100 824 824" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ca6fa"/><stop offset="0.5" stop-color="#2f6be3"/><stop offset="1" stop-color="#153a9f"/></linearGradient></defs><rect x="100" y="100" width="824" height="824" rx="185" fill="url(#lgA)"/><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"><path d="M730 448 L730 662 L499 795 L268 662 L268 395 L499 261 L575 305" stroke-width="38"/><path d="M499 383 L499 531 M499 531 L371 604 M499 531 L627 604" stroke-width="20"/></g><g fill="#ffffff"><circle cx="499" cy="383" r="31"/><circle cx="499" cy="531" r="43"/><circle cx="371" cy="604" r="39"/><circle cx="627" cy="604" r="39"/><path d="M724 252 C731 301 751 319 802 326 C751 333 731 351 724 400 C717 351 697 333 646 326 C697 319 717 301 724 252 Z"/></g></svg>
-<span class="brand">OpenMol</span>
+<header style="background:#fefdfe;border-bottom:1px solid #dfe5f1">
+<div class="wrap" style="height:60px;display:flex;align-items:center;gap:10px 32px">
+<a href="#top" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#0f1f4d">
+<svg width="32" height="32" viewBox="100 100 824 824" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ca6fa"></stop><stop offset="0.5" stop-color="#2f6be3"></stop><stop offset="1" stop-color="#153a9f"></stop></linearGradient></defs><rect x="100" y="100" width="824" height="824" rx="185" fill="url(#lgA)"></rect><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"><path d="M730 448 L730 662 L499 795 L268 662 L268 395 L499 261 L575 305" stroke-width="38"></path><path d="M499 383 L499 531 M499 531 L371 604 M499 531 L627 604" stroke-width="20"></path></g><g fill="#ffffff"><circle cx="499" cy="383" r="31"></circle><circle cx="499" cy="531" r="43"></circle><circle cx="371" cy="604" r="39"></circle><circle cx="627" cy="604" r="39"></circle><path d="M724 252 C731 301 751 319 802 326 C751 333 731 351 724 400 C717 351 697 333 646 326 C697 319 717 301 724 252 Z"></path></g></svg>
+<span style="font-size:20px;font-weight:600;letter-spacing:-0.01em">OpenMol</span>
+</a>
+<nav aria-label="Hauptmenü" style="display:flex;gap:8px 28px;font-size:14.5px;font-weight:500">
+<a class="nv" href="#funktionen">Funktionen</a>
+<a class="nv" href="#beispiele">Beispiele</a>
+<a class="nv" href="#faq">FAQ</a>
+</nav>
+<div class="kopf-aktion" style="margin-left:auto;display:flex;align-items:center;gap:18px">
+<a class="nv" href="/en/" lang="en" hreflang="en" style="font-size:14.5px;font-weight:500">EN</a>
+<a target="_blank" rel="noopener" title="Öffnet in einem neuen Tab" class="nv" href="/online/" style="font-size:14.5px;font-weight:500">Online starten</a>
+<a class="btn-p" href="#download" style="display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:9px;background:#2f6be3;color:#fff;font-weight:600;font-size:14.5px;text-decoration:none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Herunterladen</a>
+</div>
 </div>
 </header>
 
 <main>
-<div class="wrap hero">
 
-<div class="hero-head">
-<p class="eyebrow"><span class="dot" aria-hidden="true"></span>OpenMol</p>
-<h1>Der neue Benchmark zum Zeichnen von chemischen Strukturen und Reaktionen.</h1>
-</div>
+<section style="background:#f0f5fd;border-bottom:1px solid #dfe5f1;padding:36px 0">
+<div class="wrap" style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 40px;align-items:start">
 
-<p class="teaser"><strong>Hier entsteht gerade etwas ganz Großes.</strong>Sei gespannt.</p>
-
-<div class="app">
-<div class="app-bar">
-<span class="b" aria-hidden="true"></span><span class="b" aria-hidden="true"></span><span class="b" aria-hidden="true"></span>
-<span class="app-tab">Suzuki-Kupplung.openmol</span>
-</div>
-<div class="app-body">
-<div class="tools" aria-hidden="true">
-<span class="on"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><path d="M5 3l12 7-5.5 1.5L9 17z"/></svg></span>
-<span><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linecap="round"><path d="M4 16L16 4"/></svg></span>
-<span><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linejoin="round"><path d="M10 2l7 4v8l-7 4-7-4V6z"/></svg></span>
-<span>C</span>
-<span><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M12 6l4 4-4 4"/></svg></span>
-<span><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linejoin="round"><path d="M3 4h14v12H3zM3 9h14M8 4v12"/></svg></span>
-</div>
-<div class="canvas">
-<img src="img/suzuki-reaktion.png" width="2111" height="345" alt="Reaktionsschema der Suzuki-Kupplung: 4-Bromanisol und Phenylboronsäure ergeben 4-Methoxybiphenyl, Bedingungen K2CO3, Pd(PPh3)4, Dioxan/Wasser, 90 °C, 16 h">
-<img src="img/ansatztabelle.png" width="2125" height="702" alt="Zugehörige Ansatztabelle mit CAS-Nummern, GHS-Piktogrammen, Äquivalenten, Stoffmengen, Massen und Ausbeute von 86 %">
-</div>
-</div>
+<div style="grid-column:1 / -1">
+<p style="margin:0 0 10px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#153a9f;letter-spacing:.02em"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:#fd614b;display:inline-block"></span>OpenMol</p>
+<h1 style="margin:0;font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:60px;line-height:1.06;letter-spacing:-0.025em">Der neue Benchmark zum Zeichnen von chemischen Strukturen und Reaktionen.</h1>
 </div>
 
+<div>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#566079">Mit OpenMol kann man Strukturen, Reaktionen und Mechanismen in Publikationsqualität zeichnen. Ansatztabellen inklusive GHS-Symbolen entstehen automatisch aus dem Reaktionspfeil. Moleküle lassen sich in 3D drehen, und eine KI-Anwendung der eigenen Wahl kann mitzeichnen.</p>
+<div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">
+<a target="_blank" rel="noopener" title="Öffnet in einem neuen Tab" class="btn-p" href="/online/" style="display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:9px;background:#2f6be3;color:#fff;font-weight:600;font-size:15px;text-decoration:none">OpenMol online ausprobieren</a>
+<a class="btn-s" href="#download" style="display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:9px;border:1.5px solid #153a9f;color:#153a9f;font-weight:600;font-size:15px;text-decoration:none">Für macOS und Windows laden</a>
 </div>
+<p style="margin:12px 0 0;font-size:13px;color:#566079">Kostenlose Version für macOS, Windows und im Browser. Öffnet CDXML- und CDX-Dateien und speichert CDXML.</p>
+
+<div style="margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<a href="#ansatz" style="display:flex;align-items:center;gap:10px;color:#0f1f4d;text-decoration:none;padding:8px 10px;background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v16H3zM3 10h18M9 4v16"></path></svg></span>
+<span style="line-height:1.3"><span style="display:block;font-weight:600;font-size:14px">Ansatztabelle</span><span style="display:block;font-size:12.5px;color:#566079">Mit GHS-Symbolen</span></span></a>
+<a href="#tabs" style="display:flex;align-items:center;gap:10px;color:#0f1f4d;text-decoration:none;padding:8px 10px;background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5"></path></svg></span>
+<span style="line-height:1.3"><span style="display:block;font-weight:600;font-size:14px">3D-Modus</span><span style="display:block;font-size:12.5px;color:#566079">Moleküle im Raum drehen</span></span></a>
+<a href="#tabs" style="display:flex;align-items:center;gap:10px;color:#0f1f4d;text-decoration:none;padding:8px 10px;background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 13h6M9 17h6"></path></svg></span>
+<span style="line-height:1.3"><span style="display:block;font-weight:600;font-size:14px">Word und PowerPoint</span><span style="display:block;font-size:12.5px;color:#566079">Windows und macOS</span></span></a>
+<a href="#tabs" style="display:flex;align-items:center;gap:10px;color:#0f1f4d;text-decoration:none;padding:8px 10px;background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"></path></svg></span>
+<span style="line-height:1.3"><span style="display:block;font-weight:600;font-size:14px">KI-Steuerung</span><span style="display:block;font-size:12.5px;color:#566079">Die KI-Anwendung deiner Wahl</span></span></a>
+</div>
+</div>
+
+<div style="background:#fefdfe;border:1px solid #cfd8ea;border-radius:12px;box-shadow:0 1px 2px rgba(15,31,77,.06),0 18px 48px -24px rgba(15,31,77,.3);overflow:hidden">
+<div style="display:flex;align-items:center;gap:7px;padding:0 14px;height:36px;background:#f6f8fc;border-bottom:1px solid #dfe5f1">
+<span aria-hidden="true" style="width:10px;height:10px;border-radius:50%;background:#cfd8ea"></span>
+<span aria-hidden="true" style="width:10px;height:10px;border-radius:50%;background:#cfd8ea"></span>
+<span aria-hidden="true" style="width:10px;height:10px;border-radius:50%;background:#cfd8ea"></span>
+<span style="margin-left:12px;padding:5px 14px;background:#fefdfe;border:1px solid #dfe5f1;border-bottom:none;border-radius:7px 7px 0 0;font-size:12px;font-weight:500;align-self:flex-end">Suzuki-Kupplung.openmol</span>
+</div>
+<div style="display:flex">
+<div aria-hidden="true" style="width:44px;flex:none;background:#f6f8fc;border-right:1px solid #dfe5f1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0">
+<span style="width:30px;height:30px;border-radius:7px;background:#2f6be3;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><path d="M5 3l12 7-5.5 1.5L9 17z"></path></svg></span>
+<span style="width:30px;height:30px;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linecap="round"><path d="M4 16L16 4"></path></svg></span>
+<span style="width:30px;height:30px;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linejoin="round"><path d="M10 2l7 4v8l-7 4-7-4V6z"></path></svg></span>
+<span style="width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px;color:#566079">C</span>
+<span style="width:30px;height:30px;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M12 6l4 4-4 4"></path></svg></span>
+<span style="width:30px;height:30px;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linejoin="round"><path d="M3 4h14v12H3zM3 9h14M8 4v12"></path></svg></span>
+</div>
+<div style="flex:1;min-width:0;padding:16px 18px 14px">
+<img src="/img/suzuki-reaktion-v3.png" alt="Reaktionsschema der Suzuki-Kupplung: 4-Bromanisol und Phenylboronsäure ergeben 4-Methoxybiphenyl, Bedingungen K2CO3, Pd(PPh3)4, Dioxan/Wasser, 90 °C, 16 h, Ausbeute 86 %" style="display:block;width:100%;height:auto">
+<img src="/img/ansatztabelle-v3.png" alt="Zugehörige Ansatztabelle mit CAS-Nummern, GHS-Piktogrammen, Äquivalenten, Stoffmengen, Massen und Ausbeute von 86 %" style="display:block;width:100%;height:auto;margin-top:8px">
+<div style="margin-top:12px;display:flex;align-items:center;gap:10px;padding:10px 14px;background:#f0f5fd;border:1.5px solid #2f6be3;border-radius:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f6be3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M4 20l4-1 11-11-3-3L5 16z"></path><path d="M14 6l3 3"></path></svg><span style="font-size:14px;font-weight:600;line-height:1.35">Eigener Bearbeitungsmodus: Die Tabelle lässt sich benutzerfreundlich ausfüllen.</span></div>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="funktionen" style="padding:40px 0 16px">
+<div class="wrap">
+<div style="margin-bottom:18px">
+<h2 class="sec">Benutzerfreundliche Bedienung von Anfang an</h2>
+<p style="margin:8px 0 0;max-width:900px;font-size:15px;color:#566079">OpenMol wurde für maximale Benutzerfreundlichkeit entwickelt. Alle Funktionen lassen sich intuitiv bedienen, damit die Chemie in den Fokus rücken kann.</p>
+</div>
+
+<div class="grid12">
+
+<article class="cd nl" style="grid-column:span 12;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center">
+<div>
+<div class="kk">ZEICHNEN</div>
+<h3>Strukturen, Reaktionen und Mechanismen</h3>
+<p>Bindungen, Ringe, Reaktionspfeile mit Bedingungen und Mechanismuspfeile mit einem und zwei Elektronen. Vertraute Tastenkürzel und Hotkeys machen das Zeichnen schnell, Strukturen lassen sich per Name oder CAS-Nummer über PubChem einfügen.</p>
+<ul class="ck">
+<li>Mehrere Dokumente in Tabs, Seitenformate von A0 bis PowerPoint</li>
+<li>Stilvorlagen für Standard, ACS 1996 und Präsentation</li>
+<li>Export als SVG, PNG, PDF, CDXML und Molfile</li>
+</ul>
+</div>
+<img class="shot" src="/img/mechanismus-sn2-cyanid-v2.png" alt="Mechanismus einer nukleophilen Substitution (SN2): Cyanid greift Bromethan an und ergibt Propionitril und Bromid, rote Mechanismuspfeile zeigen die Elektronenverschiebung">
+</article>
+
+<article id="ansatz" class="cd" style="grid-column:span 12;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,5fr);gap:20px;align-items:start">
+<div>
+<div class="kk">ANSATZTABELLE</div>
+<h3>Reaktionspfeil und Ansatztabelle bleiben synchron</h3>
+<p>Temperatur, Zeit, Atmosphäre, Lösungsmittel und Reagenzien mit Äquivalenten werden aus dem Pfeiltext gelesen und mit der Tabelle abgeglichen, in beide Richtungen. Mengen, Zielkonzentration und Ausbeute rechnet OpenMol aus.</p>
+<ul class="ck">
+<li>Eigener Bearbeitungsmodus für die Tabelle</li>
+<li>CAS-Nummer und GHS-Piktogramme je Stoff, automatisch aus PubChem</li>
+<li>Äquivalente, n, m, V, Dichte und Konzentration je Stoff</li>
+<li>Theoretische Menge, erhaltene Masse und Ausbeute</li>
+<li>Die Tabelle wird im Schema mitexportiert, auch als CDXML</li>
+</ul>
+</div>
+
+<div style="background:#f6f8fc;border:1px solid #cfd8ea;border-radius:12px;padding:14px 16px">
+<div style="display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;color:#153a9f;letter-spacing:.05em"><span aria-hidden="true" style="width:20px;height:20px;border-radius:50%;background:#2f6be3;color:#fff;font-size:11.5px;display:inline-flex;align-items:center;justify-content:center">1</span>ZUM EINTRAGEN</div>
+<p style="margin:6px 0 0;font-size:13px;color:#566079;text-align:left">Probier es aus: Ansatzgröße und Äquivalente ändern.</p>
+<div style="margin-top:8px;font-size:12.5px;font-weight:600">Ansatzgröße</div>
+<div role="group" aria-label="Ansatzgröße" style="margin-top:4px;display:flex;flex-wrap:wrap;gap:6px">
+
+<button class="tb" type="button" aria-pressed="false" data-dc-on-click="scales.0.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;background:#fefdfe;color:#0f1f4d;border-color:#cfd8ea;">0,5 mmol</button>
+
+<button class="tb" type="button" aria-pressed="true" data-dc-on-click="scales.1.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;background:#153a9f;color:#fff;border-color:#153a9f;">1 mmol</button>
+
+<button class="tb" type="button" aria-pressed="false" data-dc-on-click="scales.2.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;background:#fefdfe;color:#0f1f4d;border-color:#cfd8ea;">2 mmol</button>
+
+<button class="tb" type="button" aria-pressed="false" data-dc-on-click="scales.3.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;background:#fefdfe;color:#0f1f4d;border-color:#cfd8ea;">5 mmol</button>
+
+</div>
+<div style="margin-top:8px;font-size:12.5px;font-weight:600">Äquivalente NaBH₄</div>
+<div role="group" aria-label="Äquivalente NaBH4" style="margin-top:4px;display:flex;flex-wrap:wrap;gap:6px">
+
+<button class="tb" type="button" aria-pressed="false" data-dc-on-click="eqs.0.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;background:#fefdfe;color:#0f1f4d;border-color:#cfd8ea;">0,5 Äq.</button>
+
+<button class="tb" type="button" aria-pressed="true" data-dc-on-click="eqs.1.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;background:#153a9f;color:#fff;border-color:#153a9f;">1 Äq.</button>
+
+<button class="tb" type="button" aria-pressed="false" data-dc-on-click="eqs.2.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;background:#fefdfe;color:#0f1f4d;border-color:#cfd8ea;">1,5 Äq.</button>
+
+</div>
+<div style="margin-top:10px;overflow-x:auto">
+<table class="st num" style="font-size:12.5px">
+<thead><tr><th scope="col">Stoff</th><th scope="col">Äq.</th><th scope="col">n</th><th scope="col">m</th></tr></thead>
+<tbody>
+
+<tr><th scope="row" style="font-weight:500;color:#0f1f4d;font-size:12.5px">Acetophenon</th><td><span style="display:inline-block;padding:1px 7px;background:#fefdfe;border:1px solid #b9c5dd;border-radius:6px">1</span></td><td style="color:#566079">1 mmol</td><td>120 mg</td></tr>
+
+<tr><th scope="row" style="font-weight:500;color:#0f1f4d;font-size:12.5px">NaBH₄</th><td><span style="display:inline-block;padding:1px 7px;background:#fefdfe;border:1px solid #b9c5dd;border-radius:6px">1</span></td><td style="color:#566079">1 mmol</td><td>37,8 mg</td></tr>
+
+</tbody></table>
+</div>
+</div>
+
+<div style="background:#fefdfe;border:1px solid #cfd8ea;border-radius:12px;padding:14px 16px">
+<div style="display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;color:#153a9f;letter-spacing:.05em"><span aria-hidden="true" style="width:20px;height:20px;border-radius:50%;background:#2f6be3;color:#fff;font-size:11.5px;display:inline-flex;align-items:center;justify-content:center">2</span>IM DOKUMENT</div>
+<div style="margin-top:12px;font-family:Arial,Helvetica,sans-serif;color:#111418">
+<div style="display:flex;align-items:center;justify-content:center;gap:4px">
+<img src="/img/acetophenon.png" alt="Acetophenon" style="display:block;flex:none;height:76px;width:auto">
+<div style="flex:1;min-width:0;max-width:210px;text-align:center;font-size:13.5px;line-height:1.3">
+<div>NaBH<sub style="font-size:.72em">4</sub> (1.0 equiv)</div>
+<svg viewBox="0 0 160 12" width="100%" aria-hidden="true" style="display:block;margin:3px 0"><path d="M3 6H151" stroke="#111418" stroke-width="1.3"></path><path d="M157 6L147 2.2L149.5 6L147 9.8Z" fill="#111418"></path></svg>
+<div>EtOH, 0 °C → RT, 1 h</div>
+</div>
+<img src="/img/phenylethanol.png" alt="1-Phenylethanol" style="display:block;flex:none;height:76px;width:auto">
+</div>
+<div style="margin-top:12px;overflow-x:auto">
+<table class="num" style="width:100%;border-collapse:collapse;font-size:11.5px;border-top:1.5px solid #111418;border-bottom:1.5px solid #111418">
+<thead><tr style="border-bottom:1px solid #111418"><th scope="col" style="padding:4px 6px 4px 0;text-align:left;color:#4b5260;font-weight:700">Edukte und Reagenzien</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700">Äq.</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700">n</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-right:0">m</th></tr></thead>
+<tbody>
+
+<tr><th scope="row" style="padding:2px 6px 2px 0;text-align:left;font-weight:400">Acetophenon</th><td style="padding:2px 6px;text-align:right;font-weight:700">1.00 Äq.</td><td style="padding:2px 6px;text-align:right">1.00 mmol</td><td style="padding:2px 6px;text-align:right;padding-right:0">120.2 mg</td></tr>
+
+<tr><th scope="row" style="padding:2px 6px 2px 0;text-align:left;font-weight:400">NaBH₄</th><td style="padding:2px 6px;text-align:right;font-weight:400">1.00 Äq.</td><td style="padding:2px 6px;text-align:right">1.00 mmol</td><td style="padding:2px 6px;text-align:right;padding-right:0">37.83 mg</td></tr>
+
+<tr style="border-bottom:1px solid #111418"><th scope="col" style="padding:4px 6px 4px 0;text-align:left;color:#4b5260;font-weight:700;padding-top:8px">Lösungsmittel</th><td></td><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-top:8px">V</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-top:8px;padding-right:0">m</th></tr>
+<tr><th scope="row" style="padding:2px 6px 2px 0;text-align:left;font-weight:400">Ethanol</th><td></td><td style="padding:2px 6px;text-align:right">5.00 mL</td><td style="padding:2px 6px;text-align:right;padding-right:0">3.94 g</td></tr>
+<tr style="border-bottom:1px solid #111418"><th scope="col" style="padding:4px 6px 4px 0;text-align:left;color:#4b5260;font-weight:700;padding-top:8px">Produkte</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-top:8px">Äq.</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-top:8px">n (theor.)</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-top:8px;padding-right:0">m (theor.)</th></tr>
+<tr><th scope="row" style="padding:2px 6px 2px 0;text-align:left;font-weight:400;padding-bottom:4px">1-Phenylethanol</th><td></td><td style="padding:2px 6px;text-align:right;padding-bottom:4px">1.00 mmol</td><td style="padding:2px 6px;text-align:right;padding-right:0;padding-bottom:4px">122.2 mg</td></tr>
+</tbody></table>
+</div>
+<p style="margin:5px 0 0;font-size:11.5px;text-align:left"><strong>Bedingungen:</strong> 0 °C → RT, 1 h, c = 0.20 mol/L</p>
+<p style="margin:3px 0 0;font-size:11.5px;font-style:italic;text-align:left">Ohne Gewähr, Sicherheitsdatenblätter prüfen.</p>
+</div>
+<p style="margin:8px 0 0;font-size:12.5px;color:#153a9f;font-weight:600;text-align:left">Beide Tabellen und der Reaktionspfeil bleiben in beide Richtungen synchron.</p>
+</div>
+</article>
+
+<article id="tabs" class="cd nl" style="grid-column:span 12">
+<div role="group" aria-label="Weitere Funktionen" style="display:flex;flex-wrap:wrap;gap:8px">
+
+<button class="tb" type="button" aria-pressed="true" data-dc-on-click="tabs.0.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;min-height:38px;padding:0 18px;font-size:14px;background:#153a9f;color:#fff;border-color:#153a9f;">3D-Modus</button>
+
+<button class="tb" type="button" aria-pressed="false" data-dc-on-click="tabs.1.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;min-height:38px;padding:0 18px;font-size:14px;background:#fefdfe;color:#0f1f4d;border-color:#cfd8ea;">CDXML und CDX</button>
+
+<button class="tb" type="button" aria-pressed="false" data-dc-on-click="tabs.2.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;min-height:38px;padding:0 18px;font-size:14px;background:#fefdfe;color:#0f1f4d;border-color:#cfd8ea;">Word &amp; PowerPoint</button>
+
+<button class="tb" type="button" aria-pressed="false" data-dc-on-click="tabs.3.pick" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;min-height:38px;padding:0 18px;font-size:14px;background:#fefdfe;color:#0f1f4d;border-color:#cfd8ea;">KI-Steuerung</button>
+
+</div>
+
+<div style="margin-top:18px;min-height:400px">
+
+<div>
+<div style="display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px;align-items:start">
+<div>
+<div class="kk">3D-MODUS</div>
+<h3>3D-Modus für komplexe Moleküle</h3>
+<p>Moleküle frei im Raum drehen, mit Tiefendarstellung. Makrozyklen, Ferrocen und andere Sandwichkomplexe werden sauber aufgebaut.</p>
+<ul class="ck">
+<li>Vorlagen für Metallocene und Sandwichkomplexe</li>
+<li>Cycloparaphenylene und Pillararene als 3D-Vorlagen</li>
+<li>Jederzeit zurück zur 2D-Zeichnung</li>
+</ul>
+</div>
+<div style="background:#f0f5fd;border:1px solid #dfe5f1;border-radius:12px;padding:16px;height:400px;box-sizing:border-box;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;min-height:0">
+<div style="flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ferrocen in räumlicher Darstellung: Eisen zwischen zwei Cyclopentadienyl-Ringen" style="display:block;width:100%;max-width:190px;height:auto" viewBox="-46.36067977499792 -73.51690705088303 93 148"><g><g class="molecule"><g><path d="M32.36,-49.95L20,-34.48L-20,-34.48L-32.36,-49.95L-32.36,-45.2L-20,-29.73L20,-29.73L32.36,-45.2Z" fill="#111418" stroke="#111418" stroke-width="1" stroke-linejoin="round"></path><path d="M-20,-34.48L-32.36,-49.95L0,-59.52L32.36,-49.95L20,-34.48Z" fill="none" stroke="#111418" stroke-width="1.67" stroke-linejoin="round"></path><ellipse cx="0" cy="-45.68" rx="22.46" ry="9.13" transform="rotate(0 0 -45.68)" fill="none" stroke="#111418" stroke-width="1.67"></ellipse></g><g><path d="M32.36,49.95L0,59.52L-32.36,49.95L-32.36,54.7L0,64.27L32.36,54.7Z" fill="#111418" stroke="#111418" stroke-width="1" stroke-linejoin="round"></path><path d="M-32.36,49.95L-20,34.48L20,34.48L32.36,49.95L0,59.52Z" fill="none" stroke="#111418" stroke-width="1.67" stroke-linejoin="round"></path><ellipse cx="0" cy="45.68" rx="22.46" ry="9.13" transform="rotate(0 0 45.68)" fill="none" stroke="#111418" stroke-width="1.67"></ellipse></g><line x1="0" y1="-13.34" x2="0" y2="-45.68" stroke="#111418" stroke-width="1.67" stroke-linecap="round"></line><line x1="0" y1="13.49" x2="0" y2="45.68" stroke="#111418" stroke-width="1.67" stroke-linecap="round"></line><g></g><g><text x="-16.22" y="9.95" font-family="Arial, &quot;Helvetica Neue&quot;, Helvetica, sans-serif" font-size="27.8" fill="#111418" style="white-space:pre">Fe</text></g></g></g></svg></div>
+<span style="font-size:13px;font-weight:600;text-align:center">Ferrocen</span></div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;min-height:0">
+<div style="flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center"><img src="/img/cpp8-ohne-fuellung.png" alt="[8]Cycloparaphenylen in räumlicher Darstellung" style="display:block;max-width:100%;max-height:300px;width:auto;height:auto"></div>
+<span style="font-size:13px;font-weight:600;text-align:center">[8]Cycloparaphenylen</span></div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;min-height:0">
+<div style="flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center"><img src="/img/pillar5-v2.png" alt="Pillar[5]aren in räumlicher Darstellung" style="display:block;max-width:100%;max-height:300px;width:auto;height:auto"></div>
+<span style="font-size:13px;font-weight:600;text-align:center">Pillar[5]aren</span></div>
+</div>
+</div>
+</div>
+
+<div hidden="">
+<div style="display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px;align-items:start">
+<div>
+<div class="kk">DATEIFORMATE</div>
+<h3>Deine Zeichnungen ziehen mit um</h3>
+<p>OpenMol öffnet vorhandene CDXML- und CDX-Dateien direkt und macht sie wieder bearbeitbar. Arbeiten andere mit etablierter Zeichensoftware weiter, gibst du ihnen deine Zeichnung als CDXML zurück. Auch die Ansatztabelle wird mitexportiert.</p>
+<ul class="ck">
+<li>CDXML- und CDX-Dateien öffnen, auch per Drag &amp; Drop</li>
+<li>In der bisherigen Software kopieren, in OpenMol einfügen: Die Zeichnung kommt bearbeitbar an</li>
+<li>Export als CDXML-Dokument im ACS-Stil</li>
+<li>Import auch per Name oder CAS-Nummer über PubChem</li>
+</ul>
+</div>
+<div style="background:#f0f5fd;border:1px solid #dfe5f1;border-radius:12px;padding:16px;min-height:300px;box-sizing:border-box;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start">
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:16px">
+<div class="kk">CDXML UND CDX → OPENMOL</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill">CDXML</span><span class="pill">CDX</span><span class="pill">Zwischenablage</span></div>
+<ul class="ck" style="font-size:13.5px;gap:4px">
+<li>Atome, Bindungen und Kürzel</li>
+<li>Texte, auch gedreht, und griechische Zeichen</li>
+<li>Reaktionspfeile, Plus-Zeichen und Elektronenpfeile</li>
+<li>Klammern, Formen, Kurven und eingebettete Bilder</li>
+<li>Stereogruppen, Deuterium und Tritium</li>
+<li>Ringfüllungen, Farben und der Stil des Dokuments</li>
+</ul>
+<p style="margin:10px 0 0;font-size:12.5px;color:#566079;text-align:left">Was sich nicht übertragen lässt, zählt OpenMol nach dem Öffnen auf.</p>
+</div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:16px">
+<div class="kk">OPENMOL → CDXML</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill">CDXML</span></div>
+<ul class="ck" style="font-size:13.5px;gap:4px">
+<li>Bindungslänge 14,4 pt im ACS-Stil</li>
+<li>Ringfüllungen bleiben Ringfüllungen</li>
+<li>Die Ansatztabelle kommt mit</li>
+</ul>
+<p style="margin:10px 0 0;font-size:12.5px;color:#566079;text-align:left">Eingebettete Bilder werden nicht exportiert, Farbverläufe werden einfarbig.</p>
+</div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:16px;grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px">
+<div class="kk" style="margin:0">WEITERE FORMATE</div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:#566079"><span class="pill">Molfile</span>öffnen und speichern<span class="pill" style="margin-left:6px">SMILES</span>lesen<span class="pill" style="margin-left:6px">SVG</span><span class="pill">PNG</span><span class="pill">PDF</span>exportieren</div>
+</div>
+<p style="grid-column:1 / -1;margin:4px 0 0;font-size:13px;text-align:left">Getestet mit Dateien aus älteren und neueren Versionen etablierter Zeichensoftware.</p>
+</div>
+</div>
+</div>
+
+
+<div hidden="">
+<div style="display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px;align-items:start">
+<div>
+<div class="kk">WORD UND POWERPOINT</div>
+<h3>Zusammenarbeiten über alle Betriebssysteme</h3>
+<p>Beim Kopieren aus OpenMol nach Word oder PowerPoint wandert die OpenMol-Datei mit. So haben alle im Team mit dem Office-Dokument automatisch auch die OpenMol-Datei. Mit dem Add-in lässt sich die Struktur auf jedem Betriebssystem wieder in OpenMol bearbeiten, ohne ihre Position im Office-Dokument zu verlieren.</p>
+<ul class="ck">
+<li>Kopierte OpenMol-Elemente tragen die Datei in sich und bleiben bearbeitbar</li>
+<li>Demnächst auch unter Linux und für LibreOffice</li>
+</ul>
+</div>
+<div style="background:#f0f5fd;border:1px solid #dfe5f1;border-radius:12px;padding:16px;min-height:300px;box-sizing:border-box;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start">
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:16px"><div class="kk">SO GEHT'S</div>
+<div style="margin-top:10px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;gap:12px;align-items:center"><span style="flex:none;width:28px;height:28px;border-radius:50%;background:#2f6be3;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center">1</span><span style="font-size:14px">Grafik in Word oder PowerPoint markieren</span></div>
+<div style="display:flex;gap:12px;align-items:center"><span style="flex:none;width:28px;height:28px;border-radius:50%;background:#2f6be3;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center">2</span><span style="font-size:14px">In OpenMol bearbeiten</span></div>
+<div style="display:flex;gap:12px;align-items:center"><span style="flex:none;width:28px;height:28px;border-radius:50%;background:#2f6be3;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center">3</span><span style="font-size:14px">Mit einem Klick zurück ins Dokument</span></div>
+</div></div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:16px"><div class="kk">VERFÜGBARKEIT</div>
+<table class="st" style="margin-top:6px;font-size:13.5px">
+<thead><tr><th scope="col"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Programm</span></th><th scope="col">Windows</th><th scope="col">macOS</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="font-weight:500;color:#0f1f4d;font-size:13.5px">Word-Add-in</th><td><span style="color:#2f6be3;font-weight:700" aria-hidden="true">✓</span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">verfügbar</span></td><td><span style="color:#2f6be3;font-weight:700" aria-hidden="true">✓</span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">verfügbar</span></td></tr>
+<tr><th scope="row" style="font-weight:500;color:#0f1f4d;font-size:13.5px;border-bottom:none">PowerPoint-Add-in</th><td style="border-bottom:none"><span style="color:#2f6be3;font-weight:700" aria-hidden="true">✓</span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">verfügbar</span></td><td style="border-bottom:none"><span style="color:#2f6be3;font-weight:700" aria-hidden="true">✓</span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">verfügbar</span></td></tr>
+</tbody></table></div>
+</div>
+</div>
+</div>
+
+<div hidden="">
+<div style="display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px;align-items:start">
+<div>
+<div class="kk">KI-STEUERUNG</div>
+<h3>Die KI-Anwendung deiner Wahl zeichnet mit</h3>
+<p>Über MCP steuert jede kompatible KI-Anwendung OpenMol: Strukturen und ganze Reaktionen zeichnen, aufräumen, Ansatztabellen anlegen und ausfüllen, die Zeichnung als Bild ansehen. Die Verbindung zwischen OpenMol und der KI-Anwendung läuft lokal auf dem eigenen Rechner.</p>
+<p>Gut für Skizzen von Geräten und Aufbauten, die du nicht von Hand zeichnen möchtest, etwa einen Rückflusskühler.</p>
+</div>
+<div style="background:#f0f5fd;border:1px solid #dfe5f1;border-radius:12px;padding:16px;min-height:300px;box-sizing:border-box">
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:18px">
+<div class="kk">BEISPIEL-ANFRAGE</div>
+<p style="margin:6px 0 0;font-size:15px;line-height:1.55;color:#0f1f4d">Zeichne die Suzuki-Kupplung von 4-Bromanisol mit Phenylboronsäure (Pd(PPh₃)₄, K₂CO₃, Dioxan/Wasser, 90 °C) und lege die Ansatztabelle für 1 mmol an.</p>
+<div style="margin-top:14px;padding-top:14px;border-top:1px solid #dfe5f1;display:flex;flex-direction:column;gap:6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:#153a9f"><span>✓ draw_reaction</span><span>✓ create_stoich_table</span><span>✓ set_stoich_row</span></div>
+<p style="margin:14px 0 0;font-size:13.5px;text-align:left">Reaktion und Ansatztabelle sind in OpenMol geöffnet und weiter bearbeitbar.</p>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="mehr" style="padding:16px 0 40px">
+<div class="wrap">
+<div style="background:#f6f8fc;border:1px solid #dfe5f1;border-radius:14px;padding:20px">
+<h2 class="sec" style="font-size:22px">Und alles, was ein Zeichenprogramm können muss</h2>
+<div class="nl" style="margin-top:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px">
+<div style="display:flex;gap:12px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"></path></svg></span>
+<div><h3 style="margin:0;font-size:15.5px;font-weight:600">Analyse</h3><p style="margin:4px 0 0;font-size:13.5px;line-height:1.45;color:#566079">Summenformel, Molmasse, exakte Masse, Elementaranalyse, cLogP, TPSA, Isotopenmuster und CIP-Konfiguration direkt an der Zeichnung.</p></div>
+</div>
+<div style="display:flex;gap:12px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 9h18M8 5v4"></path></svg></span>
+<div><h3 style="margin:0;font-size:15.5px;font-weight:600">Tabs und Seitenformate</h3><p style="margin:4px 0 0;font-size:13.5px;line-height:1.45;color:#566079">Mehrere Dokumente gleichzeitig, Seitenformate von A0 bis PowerPoint, vertraute Tastenkürzel und Hotkeys für schnelles Zeichnen.</p></div>
+</div>
+<div style="display:flex;gap:12px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"></path></svg></span>
+<div><h3 style="margin:0;font-size:15.5px;font-weight:600">Stilvorlagen</h3><p style="margin:4px 0 0;font-size:13.5px;line-height:1.45;color:#566079">Vorlagen für Standard, ACS 1996 und Präsentation sowie Vorlagen für Ringe, Aminosäuren, Zucker und bekannte Moleküle.</p></div>
+</div>
+<div style="display:flex;gap:12px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"></path></svg></span>
+<div><h3 style="margin:0;font-size:15.5px;font-weight:600">Import per Name oder CAS</h3><p style="margin:4px 0 0;font-size:13.5px;line-height:1.45;color:#566079">Strukturen über PubChem einfügen, als SMILES oder Molfile übernehmen und als SVG, PNG oder PDF exportieren.</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="beispiele" style="padding:0 0 40px">
+<div class="wrap">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 32px;margin-bottom:18px">
+<h2 class="sec">Beispiele aus OpenMol</h2>
+<p style="margin:0;font-size:15px;color:#566079">Alle Zeichnungen auf dieser Seite wurden direkt in OpenMol erstellt und exportiert.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/suzuki-reaktion-v3.png" alt="Suzuki-Kupplung von 4-Bromanisol mit Phenylboronsäure" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">Suzuki-Kupplung</strong><span style="color:#566079"> · Reaktionsschema mit Bedingungen</span></figcaption>
+</figure>
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/synthese-zweistufig.png" alt="Zweistufige Synthese: Benzoesäure wird mit Methanol und Schwefelsäure zum Methylester und mit LiAlH4 zum Benzylalkohol" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">Mehrstufige Synthese</strong><span style="color:#566079"> · von der Säure zum Alkohol</span></figcaption>
+</figure>
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/ansatztabelle-v3.png" alt="Ansatztabelle mit GHS-Piktogrammen" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">Ansatztabelle mit GHS</strong><span style="color:#566079"> · CAS-Nummer, Piktogramme, Mengen</span></figcaption>
+</figure>
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/diels-alder-v2.png" alt="Diels-Alder-Reaktion von Butadien mit Maleinsäureanhydrid, rote Pfeile zeigen die Elektronenverschiebung" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">Diels-Alder-Reaktion</strong><span style="color:#566079"> · Butadien und Maleinsäureanhydrid</span></figcaption>
+</figure>
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/aspirin-v2.png" alt="Synthese von Acetylsalicylsäure (3) aus Salicylsäure (1) und Essigsäureanhydrid (2) mit Phosphorsäure, Ausbeute 95 %" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">Acetylsalicylsäure</strong><span style="color:#566079"> · typisches Praktikumsschema</span></figcaption>
+</figure>
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/mechanismus-sn2-cyanid-v2.png" alt="SN2-Mechanismus mit Elektronenpfeilen: Cyanid greift Bromethan an" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">S<sub style="font-size:.75em">N</sub>2-Mechanismus</strong><span style="color:#566079"> · Pfeile für die Elektronenverschiebung</span></figcaption>
+</figure>
+
+</div>
+</div>
+</section>
+
+<section style="padding:0 0 40px">
+<div class="wrap">
+<div id="online" style="background:#153a9f;color:#fff;border-radius:14px;padding:28px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px">
+<div style="flex:1 1 420px;min-width:0">
+<h2 style="margin:0;font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:28px;line-height:1.15;letter-spacing:-0.015em;color:#fff">OpenMol direkt im Browser</h2>
+<p style="margin:10px 0 0;font-size:15.5px;line-height:1.5;color:#c9daf8;max-width:680px">Zum Ausprobieren und für unterwegs: Zeichne Strukturen und Reaktionen online, ganz ohne Installation. Deine Zeichnungen bleiben in deinem Browser.</p>
+</div>
+<a target="_blank" rel="noopener" title="Öffnet in einem neuen Tab" class="btn-c" href="/online/" style="flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:9px;background:#fd614b;color:#0f1f4d;font-weight:700;font-size:15px;text-decoration:none">OpenMol online starten</a>
+</div>
+</div>
+</section>
+
+<section style="padding:40px 0 48px;background:#f6f8fc;border-top:1px solid #dfe5f1;border-bottom:1px solid #dfe5f1">
+<div class="wrap" style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start">
+
+<div id="download">
+<h2 class="sec">OpenMol herunterladen</h2>
+<p style="margin:8px 0 0;font-size:15px;color:#566079">Die Desktop-Version läuft auf macOS und Windows. Eine Linux-Version sowie Apps für Android und iPad sind geplant.</p>
+<div style="margin-top:16px;display:flex;flex-direction:column;gap:10px">
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:12px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+<div><h3 style="margin:0;font-size:16px;font-weight:600">macOS</h3><p style="margin:2px 0 0;color:#566079;font-size:13px;line-height:1.4;text-align:left"><span data-om-release="mac">Aktuelle Version · für Macs mit Apple-Chip (M1 und neuer)</span></p></div>
+<a class="btn-p" href="https://github.com/monsproduction/OpenMol/releases/latest" data-om-download="mac" style="flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:9px;background:#2f6be3;color:#fff;font-weight:600;font-size:14px;text-decoration:none">Für macOS laden</a>
+</div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:12px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+<div><h3 style="margin:0;font-size:16px;font-weight:600">Windows</h3><p style="margin:2px 0 0;color:#566079;font-size:13px;line-height:1.4;text-align:left"><span data-om-release="win">Aktuelle Version · für Windows</span></p></div>
+<a class="btn-p" href="https://github.com/monsproduction/OpenMol/releases/latest" data-om-download="win" style="flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:9px;background:#2f6be3;color:#fff;font-weight:600;font-size:14px;text-decoration:none">Für Windows laden</a>
+</div>
+</div>
+</div>
+
+<div id="faq">
+<h2 class="sec">Häufige Fragen</h2>
+<div style="margin-top:16px;background:#fefdfe;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+
+<div style="border-bottom:1px solid #dfe5f1">
+<h3 style="margin:0;font-size:15px;font-weight:600"><button class="fq" type="button" aria-expanded="true" data-dc-on-click="faq.t0" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 18px;background:#fefdfe;border:none;color:#0f1f4d;font-size:15px;font-weight:600;text-align:left;cursor:pointer">Welche Dateiformate unterstützt OpenMol?<span aria-hidden="true" style="flex:none;font-size:20px;font-weight:400;color:#2f6be3;width:18px;text-align:center">–</span></button></h3>
+<p style="margin:0;padding:0 18px 14px;font-size:14px;color:#566079">OpenMol öffnet CDXML und CDX, speichert CDXML, öffnet und speichert Molfile, liest SMILES und exportiert SVG, PNG und PDF. Strukturen lassen sich außerdem per Name oder CAS-Nummer über PubChem einfügen.</p>
+</div>
+
+<div style="border-bottom:1px solid #dfe5f1">
+<h3 style="margin:0;font-size:15px;font-weight:600"><button class="fq" type="button" aria-expanded="false" data-dc-on-click="faq.t1" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 18px;background:#fefdfe;border:none;color:#0f1f4d;font-size:15px;font-weight:600;text-align:left;cursor:pointer">Kann ich meine vorhandenen Zeichnungen weiterverwenden?<span aria-hidden="true" style="flex:none;font-size:20px;font-weight:400;color:#2f6be3;width:18px;text-align:center">+</span></button></h3>
+<p hidden="" style="margin:0;padding:0 18px 14px;font-size:14px;color:#566079">Ja. OpenMol öffnet Dateien im CDXML- und CDX-Format, die viele Arbeitskreise seit Jahren nutzen, und speichert als CDXML. Zeichnungen aus etablierter Software lassen sich in der Desktop-App auch direkt über die Zwischenablage einfügen. OpenMol ist ein unabhängiges Projekt und steht in keiner Verbindung zu den Herstellern anderer Zeichenprogramme.</p>
+</div>
+
+<div style="border-bottom:1px solid #dfe5f1">
+<h3 style="margin:0;font-size:15px;font-weight:600"><button class="fq" type="button" aria-expanded="false" data-dc-on-click="faq.t2" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 18px;background:#fefdfe;border:none;color:#0f1f4d;font-size:15px;font-weight:600;text-align:left;cursor:pointer">Auf welchen Systemen läuft OpenMol?<span aria-hidden="true" style="flex:none;font-size:20px;font-weight:400;color:#2f6be3;width:18px;text-align:center">+</span></button></h3>
+<p hidden="" style="margin:0;padding:0 18px 14px;font-size:14px;color:#566079">Als Desktop-Programm auf macOS und Windows. Zusätzlich gibt es eine Online-Version, die direkt im Browser läuft.</p>
+</div>
+
+<div style="border-bottom:1px solid #dfe5f1">
+<h3 style="margin:0;font-size:15px;font-weight:600"><button class="fq" type="button" aria-expanded="false" data-dc-on-click="faq.t3" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 18px;background:#fefdfe;border:none;color:#0f1f4d;font-size:15px;font-weight:600;text-align:left;cursor:pointer">Wie funktioniert die KI-Anbindung?<span aria-hidden="true" style="flex:none;font-size:20px;font-weight:400;color:#2f6be3;width:18px;text-align:center">+</span></button></h3>
+<p hidden="" style="margin:0;padding:0 18px 14px;font-size:14px;color:#566079">OpenMol stellt eine MCP-Schnittstelle bereit. Jede kompatible KI-Anwendung kann darüber zeichnen, aufräumen und Ansatztabellen ausfüllen. Die Verbindung läuft lokal auf dem eigenen Rechner und wird in den Einstellungen eingeschaltet.</p>
+</div>
+
+<div style="border-bottom:1px solid #dfe5f1">
+<h3 style="margin:0;font-size:15px;font-weight:600"><button class="fq" type="button" aria-expanded="false" data-dc-on-click="faq.t4" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 18px;background:#fefdfe;border:none;color:#0f1f4d;font-size:15px;font-weight:600;text-align:left;cursor:pointer">Wo liegen meine Dokumente?<span aria-hidden="true" style="flex:none;font-size:20px;font-weight:400;color:#2f6be3;width:18px;text-align:center">+</span></button></h3>
+<p hidden="" style="margin:0;padding:0 18px 14px;font-size:14px;color:#566079">In der Desktop-Version liegen deine Dokumente lokal als .openmol-Dateien auf deinem Rechner. Ins Netz geht OpenMol nur für die Update-Suche und, wenn du die Online-Dienste einschaltest, für Abfragen per Name oder CAS-Nummer (PubChem, Wikidata).</p>
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
 </main>
 
-<footer>
-<div class="wrap">OpenMol ist ein unabhängiges Projekt und steht in keiner Verbindung zu ChemDraw oder dessen Hersteller.</div>
+<footer id="kontakt" style="background:#0f1f4d;color:#c9daf8">
+<div class="wrap" style="padding-top:28px;padding-bottom:28px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:32px;align-items:start">
+<div>
+<div style="display:flex;align-items:center;gap:10px;color:#fff">
+<svg width="28" height="28" viewBox="100 100 824 824" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ca6fa"></stop><stop offset="0.5" stop-color="#2f6be3"></stop><stop offset="1" stop-color="#153a9f"></stop></linearGradient></defs><rect x="100" y="100" width="824" height="824" rx="185" fill="url(#lgB)"></rect><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"><path d="M730 448 L730 662 L499 795 L268 662 L268 395 L499 261 L575 305" stroke-width="38"></path><path d="M499 383 L499 531 M499 531 L371 604 M499 531 L627 604" stroke-width="20"></path></g><g fill="#ffffff"><circle cx="499" cy="383" r="31"></circle><circle cx="499" cy="531" r="43"></circle><circle cx="371" cy="604" r="39"></circle><circle cx="627" cy="604" r="39"></circle><path d="M724 252 C731 301 751 319 802 326 C751 333 731 351 724 400 C717 351 697 333 646 326 C697 319 717 301 724 252 Z"></path></g></svg>
+<span style="font-size:18px;font-weight:600">OpenMol</span>
+</div>
+<p style="margin:12px 0 0;font-size:12.5px;line-height:1.55">OpenMol ist ein unabhängiges Projekt und steht in keiner Verbindung zu den Herstellern anderer Zeichenprogramme. CDXML und CDX nennen wir nur, um die Kompatibilität mit diesen Dateiformaten zu beschreiben.</p>
+</div>
+<div>
+<div style="font-size:11.5px;font-weight:600;letter-spacing:.06em;color:#fff">FRAGEN, FEHLER, WÜNSCHE?</div>
+<p style="margin:8px 0 0;font-size:13.5px;line-height:1.5">Rückmeldungen helfen, OpenMol besser zu machen. Schreib uns, was fehlt oder nicht wie erwartet funktioniert.</p>
+<p style="margin:8px 0 0;font-size:14px"><a class="fl" href="mailto:info@openmol.de" style="font-weight:600;color:#fff">info@openmol.de</a></p>
+</div>
+<nav aria-label="Fußzeile" style="display:flex;gap:32px;font-size:14px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:11.5px;font-weight:600;letter-spacing:.06em;color:#fff">PRODUKT</span>
+<a class="fl" href="#funktionen">Funktionen</a>
+<a class="fl" href="#beispiele">Beispiele</a>
+<a target="_blank" rel="noopener" title="Öffnet in einem neuen Tab" class="fl" href="/online/">Online-Version</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:11.5px;font-weight:600;letter-spacing:.06em;color:#fff">INFORMATION</span>
+<a class="fl" href="/impressum/">Impressum</a>
+<a class="fl" href="/datenschutz/">Datenschutz</a>
+<a class="fl" href="/en/" lang="en" hreflang="en">English</a>
+</div>
+</nav>
+</div>
 </footer>
 
 </div>
+</div>
+<script type="text/plain" id="seite-vorlage">
+<div id="top" lang="de" style="background:#fefdfe;color:#0f1f4d;font-family:'Inter',system-ui,sans-serif;font-size:15px;line-height:1.5;width:100%">
+
+<header style="background:#fefdfe;border-bottom:1px solid #dfe5f1">
+<div class="wrap" style="height:60px;display:flex;align-items:center;gap:10px 32px">
+<a href="#top" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#0f1f4d">
+<svg width="32" height="32" viewBox="100 100 824 824" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ca6fa"></stop><stop offset="0.5" stop-color="#2f6be3"></stop><stop offset="1" stop-color="#153a9f"></stop></linearGradient></defs><rect x="100" y="100" width="824" height="824" rx="185" fill="url(#lgA)"></rect><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"><path d="M730 448 L730 662 L499 795 L268 662 L268 395 L499 261 L575 305" stroke-width="38"></path><path d="M499 383 L499 531 M499 531 L371 604 M499 531 L627 604" stroke-width="20"></path></g><g fill="#ffffff"><circle cx="499" cy="383" r="31"></circle><circle cx="499" cy="531" r="43"></circle><circle cx="371" cy="604" r="39"></circle><circle cx="627" cy="604" r="39"></circle><path d="M724 252 C731 301 751 319 802 326 C751 333 731 351 724 400 C717 351 697 333 646 326 C697 319 717 301 724 252 Z"></path></g></svg>
+<span style="font-size:20px;font-weight:600;letter-spacing:-0.01em">OpenMol</span>
+</a>
+<nav aria-label="Hauptmenü" style="display:flex;gap:8px 28px;font-size:14.5px;font-weight:500">
+<a class="nv" href="#funktionen">Funktionen</a>
+<a class="nv" href="#beispiele">Beispiele</a>
+<a class="nv" href="#faq">FAQ</a>
+</nav>
+<div class="kopf-aktion" style="margin-left:auto;display:flex;align-items:center;gap:18px">
+<a class="nv" href="/en/" lang="en" hreflang="en" style="font-size:14.5px;font-weight:500">EN</a>
+<a target="_blank" rel="noopener" title="Öffnet in einem neuen Tab" class="nv" href="/online/" style="font-size:14.5px;font-weight:500">Online starten</a>
+<a class="btn-p" href="#download" style="display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:9px;background:#2f6be3;color:#fff;font-weight:600;font-size:14.5px;text-decoration:none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Herunterladen</a>
+</div>
+</div>
+</header>
+
+<main>
+
+<section style="background:#f0f5fd;border-bottom:1px solid #dfe5f1;padding:36px 0">
+<div class="wrap" style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 40px;align-items:start">
+
+<div style="grid-column:1 / -1">
+<p style="margin:0 0 10px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#153a9f;letter-spacing:.02em"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:#fd614b;display:inline-block"></span>OpenMol</p>
+<h1 style="margin:0;font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:60px;line-height:1.06;letter-spacing:-0.025em">Der neue Benchmark zum Zeichnen von chemischen Strukturen und Reaktionen.</h1>
+</div>
+
+<div>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#566079">Mit OpenMol kann man Strukturen, Reaktionen und Mechanismen in Publikationsqualität zeichnen. Ansatztabellen inklusive GHS-Symbolen entstehen automatisch aus dem Reaktionspfeil. Moleküle lassen sich in 3D drehen, und eine KI-Anwendung der eigenen Wahl kann mitzeichnen.</p>
+<div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">
+<a target="_blank" rel="noopener" title="Öffnet in einem neuen Tab" class="btn-p" href="/online/" style="display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:9px;background:#2f6be3;color:#fff;font-weight:600;font-size:15px;text-decoration:none">OpenMol online ausprobieren</a>
+<a class="btn-s" href="#download" style="display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:9px;border:1.5px solid #153a9f;color:#153a9f;font-weight:600;font-size:15px;text-decoration:none">Für macOS und Windows laden</a>
+</div>
+<p style="margin:12px 0 0;font-size:13px;color:#566079">Kostenlose Version für macOS, Windows und im Browser. Öffnet CDXML- und CDX-Dateien und speichert CDXML.</p>
+
+<div style="margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<a href="#ansatz" style="display:flex;align-items:center;gap:10px;color:#0f1f4d;text-decoration:none;padding:8px 10px;background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v16H3zM3 10h18M9 4v16"></path></svg></span>
+<span style="line-height:1.3"><span style="display:block;font-weight:600;font-size:14px">Ansatztabelle</span><span style="display:block;font-size:12.5px;color:#566079">Mit GHS-Symbolen</span></span></a>
+<a href="#tabs" style="display:flex;align-items:center;gap:10px;color:#0f1f4d;text-decoration:none;padding:8px 10px;background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5"></path></svg></span>
+<span style="line-height:1.3"><span style="display:block;font-weight:600;font-size:14px">3D-Modus</span><span style="display:block;font-size:12.5px;color:#566079">Moleküle im Raum drehen</span></span></a>
+<a href="#tabs" style="display:flex;align-items:center;gap:10px;color:#0f1f4d;text-decoration:none;padding:8px 10px;background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 13h6M9 17h6"></path></svg></span>
+<span style="line-height:1.3"><span style="display:block;font-weight:600;font-size:14px">Word und PowerPoint</span><span style="display:block;font-size:12.5px;color:#566079">Windows und macOS</span></span></a>
+<a href="#tabs" style="display:flex;align-items:center;gap:10px;color:#0f1f4d;text-decoration:none;padding:8px 10px;background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"></path></svg></span>
+<span style="line-height:1.3"><span style="display:block;font-weight:600;font-size:14px">KI-Steuerung</span><span style="display:block;font-size:12.5px;color:#566079">Die KI-Anwendung deiner Wahl</span></span></a>
+</div>
+</div>
+
+<div style="background:#fefdfe;border:1px solid #cfd8ea;border-radius:12px;box-shadow:0 1px 2px rgba(15,31,77,.06),0 18px 48px -24px rgba(15,31,77,.3);overflow:hidden">
+<div style="display:flex;align-items:center;gap:7px;padding:0 14px;height:36px;background:#f6f8fc;border-bottom:1px solid #dfe5f1">
+<span aria-hidden="true" style="width:10px;height:10px;border-radius:50%;background:#cfd8ea"></span>
+<span aria-hidden="true" style="width:10px;height:10px;border-radius:50%;background:#cfd8ea"></span>
+<span aria-hidden="true" style="width:10px;height:10px;border-radius:50%;background:#cfd8ea"></span>
+<span style="margin-left:12px;padding:5px 14px;background:#fefdfe;border:1px solid #dfe5f1;border-bottom:none;border-radius:7px 7px 0 0;font-size:12px;font-weight:500;align-self:flex-end">Suzuki-Kupplung.openmol</span>
+</div>
+<div style="display:flex">
+<div aria-hidden="true" style="width:44px;flex:none;background:#f6f8fc;border-right:1px solid #dfe5f1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0">
+<span style="width:30px;height:30px;border-radius:7px;background:#2f6be3;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><path d="M5 3l12 7-5.5 1.5L9 17z"></path></svg></span>
+<span style="width:30px;height:30px;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linecap="round"><path d="M4 16L16 4"></path></svg></span>
+<span style="width:30px;height:30px;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linejoin="round"><path d="M10 2l7 4v8l-7 4-7-4V6z"></path></svg></span>
+<span style="width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px;color:#566079">C</span>
+<span style="width:30px;height:30px;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M12 6l4 4-4 4"></path></svg></span>
+<span style="width:30px;height:30px;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#566079" stroke-width="1.8" stroke-linejoin="round"><path d="M3 4h14v12H3zM3 9h14M8 4v12"></path></svg></span>
+</div>
+<div style="flex:1;min-width:0;padding:16px 18px 14px">
+<img src="/img/suzuki-reaktion-v3.png" alt="Reaktionsschema der Suzuki-Kupplung: 4-Bromanisol und Phenylboronsäure ergeben 4-Methoxybiphenyl, Bedingungen K2CO3, Pd(PPh3)4, Dioxan/Wasser, 90 °C, 16 h, Ausbeute 86 %" style="display:block;width:100%;height:auto">
+<img src="/img/ansatztabelle-v3.png" alt="Zugehörige Ansatztabelle mit CAS-Nummern, GHS-Piktogrammen, Äquivalenten, Stoffmengen, Massen und Ausbeute von 86 %" style="display:block;width:100%;height:auto;margin-top:8px">
+<div style="margin-top:12px;display:flex;align-items:center;gap:10px;padding:10px 14px;background:#f0f5fd;border:1.5px solid #2f6be3;border-radius:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f6be3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M4 20l4-1 11-11-3-3L5 16z"></path><path d="M14 6l3 3"></path></svg><span style="font-size:14px;font-weight:600;line-height:1.35">Eigener Bearbeitungsmodus: Die Tabelle lässt sich benutzerfreundlich ausfüllen.</span></div>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="funktionen" style="padding:40px 0 16px">
+<div class="wrap">
+<div style="margin-bottom:18px">
+<h2 class="sec">Benutzerfreundliche Bedienung von Anfang an</h2>
+<p style="margin:8px 0 0;max-width:900px;font-size:15px;color:#566079">OpenMol wurde für maximale Benutzerfreundlichkeit entwickelt. Alle Funktionen lassen sich intuitiv bedienen, damit die Chemie in den Fokus rücken kann.</p>
+</div>
+
+<div class="grid12">
+
+<article class="cd nl" style="grid-column:span 12;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center">
+<div>
+<div class="kk">ZEICHNEN</div>
+<h3>Strukturen, Reaktionen und Mechanismen</h3>
+<p>Bindungen, Ringe, Reaktionspfeile mit Bedingungen und Mechanismuspfeile mit einem und zwei Elektronen. Vertraute Tastenkürzel und Hotkeys machen das Zeichnen schnell, Strukturen lassen sich per Name oder CAS-Nummer über PubChem einfügen.</p>
+<ul class="ck">
+<li>Mehrere Dokumente in Tabs, Seitenformate von A0 bis PowerPoint</li>
+<li>Stilvorlagen für Standard, ACS 1996 und Präsentation</li>
+<li>Export als SVG, PNG, PDF, CDXML und Molfile</li>
+</ul>
+</div>
+<img class="shot" src="/img/mechanismus-sn2-cyanid-v2.png" alt="Mechanismus einer nukleophilen Substitution (SN2): Cyanid greift Bromethan an und ergibt Propionitril und Bromid, rote Mechanismuspfeile zeigen die Elektronenverschiebung">
+</article>
+
+<article id="ansatz" class="cd" style="grid-column:span 12;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,5fr);gap:20px;align-items:start">
+<div>
+<div class="kk">ANSATZTABELLE</div>
+<h3>Reaktionspfeil und Ansatztabelle bleiben synchron</h3>
+<p>Temperatur, Zeit, Atmosphäre, Lösungsmittel und Reagenzien mit Äquivalenten werden aus dem Pfeiltext gelesen und mit der Tabelle abgeglichen, in beide Richtungen. Mengen, Zielkonzentration und Ausbeute rechnet OpenMol aus.</p>
+<ul class="ck">
+<li>Eigener Bearbeitungsmodus für die Tabelle</li>
+<li>CAS-Nummer und GHS-Piktogramme je Stoff, automatisch aus PubChem</li>
+<li>Äquivalente, n, m, V, Dichte und Konzentration je Stoff</li>
+<li>Theoretische Menge, erhaltene Masse und Ausbeute</li>
+<li>Die Tabelle wird im Schema mitexportiert, auch als CDXML</li>
+</ul>
+</div>
+
+<div style="background:#f6f8fc;border:1px solid #cfd8ea;border-radius:12px;padding:14px 16px">
+<div style="display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;color:#153a9f;letter-spacing:.05em"><span aria-hidden="true" style="width:20px;height:20px;border-radius:50%;background:#2f6be3;color:#fff;font-size:11.5px;display:inline-flex;align-items:center;justify-content:center">1</span>ZUM EINTRAGEN</div>
+<p style="margin:6px 0 0;font-size:13px;color:#566079;text-align:left">Probier es aus: Ansatzgröße und Äquivalente ändern.</p>
+<div style="margin-top:8px;font-size:12.5px;font-weight:600">Ansatzgröße</div>
+<div role="group" aria-label="Ansatzgröße" style="margin-top:4px;display:flex;flex-wrap:wrap;gap:6px">
+<sc-for list="{{ scales }}" as="s" hint-placeholder-count="4">
+<button class="tb" type="button" aria-pressed="{{ s.sel }}" onClick="{{ s.pick }}" style="{{ s.style }}">{{ s.label }}</button>
+</sc-for>
+</div>
+<div style="margin-top:8px;font-size:12.5px;font-weight:600">Äquivalente NaBH₄</div>
+<div role="group" aria-label="Äquivalente NaBH4" style="margin-top:4px;display:flex;flex-wrap:wrap;gap:6px">
+<sc-for list="{{ eqs }}" as="q" hint-placeholder-count="3">
+<button class="tb" type="button" aria-pressed="{{ q.sel }}" onClick="{{ q.pick }}" style="{{ q.style }}">{{ q.label }}</button>
+</sc-for>
+</div>
+<div style="margin-top:10px;overflow-x:auto">
+<table class="st num" style="font-size:12.5px">
+<thead><tr><th scope="col">Stoff</th><th scope="col">Äq.</th><th scope="col">n</th><th scope="col">m</th></tr></thead>
+<tbody>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="2">
+<tr><th scope="row" style="font-weight:500;color:#0f1f4d;font-size:12.5px">{{ r.name }}</th><td><span style="display:inline-block;padding:1px 7px;background:#fefdfe;border:1px solid #b9c5dd;border-radius:6px">{{ r.eq }}</span></td><td style="color:#566079">{{ r.n }}</td><td>{{ r.m }}</td></tr>
+</sc-for>
+</tbody></table>
+</div>
+</div>
+
+<div style="background:#fefdfe;border:1px solid #cfd8ea;border-radius:12px;padding:14px 16px">
+<div style="display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;color:#153a9f;letter-spacing:.05em"><span aria-hidden="true" style="width:20px;height:20px;border-radius:50%;background:#2f6be3;color:#fff;font-size:11.5px;display:inline-flex;align-items:center;justify-content:center">2</span>IM DOKUMENT</div>
+<div style="margin-top:12px;font-family:Arial,Helvetica,sans-serif;color:#111418">
+<div style="display:flex;align-items:center;justify-content:center;gap:4px">
+<img src="/img/acetophenon.png" alt="Acetophenon" style="display:block;flex:none;height:76px;width:auto">
+<div style="flex:1;min-width:0;max-width:210px;text-align:center;font-size:13.5px;line-height:1.3">
+<div>NaBH<sub style="font-size:.72em">4</sub> ({{ eqText }} equiv)</div>
+<svg viewBox="0 0 160 12" width="100%" aria-hidden="true" style="display:block;margin:3px 0"><path d="M3 6H151" stroke="#111418" stroke-width="1.3"></path><path d="M157 6L147 2.2L149.5 6L147 9.8Z" fill="#111418"></path></svg>
+<div>EtOH, 0 °C → RT, 1 h</div>
+</div>
+<img src="/img/phenylethanol.png" alt="1-Phenylethanol" style="display:block;flex:none;height:76px;width:auto">
+</div>
+<div style="margin-top:12px;overflow-x:auto">
+<table class="num" style="width:100%;border-collapse:collapse;font-size:11.5px;border-top:1.5px solid #111418;border-bottom:1.5px solid #111418">
+<thead><tr style="border-bottom:1px solid #111418"><th scope="col" style="padding:4px 6px 4px 0;text-align:left;color:#4b5260;font-weight:700">Edukte und Reagenzien</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700">Äq.</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700">n</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-right:0">m</th></tr></thead>
+<tbody>
+<sc-for list="{{ docRows }}" as="r" hint-placeholder-count="2">
+<tr><th scope="row" style="padding:2px 6px 2px 0;text-align:left;font-weight:400">{{ r.name }}</th><td style="padding:2px 6px;text-align:right;font-weight:{{ r.w }}">{{ r.eq }}</td><td style="padding:2px 6px;text-align:right">{{ r.n }}</td><td style="padding:2px 6px;text-align:right;padding-right:0">{{ r.m }}</td></tr>
+</sc-for>
+<tr style="border-bottom:1px solid #111418"><th scope="col" style="padding:4px 6px 4px 0;text-align:left;color:#4b5260;font-weight:700;padding-top:8px">Lösungsmittel</th><td></td><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-top:8px">V</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-top:8px;padding-right:0">m</th></tr>
+<tr><th scope="row" style="padding:2px 6px 2px 0;text-align:left;font-weight:400">Ethanol</th><td></td><td style="padding:2px 6px;text-align:right">{{ doc.v }}</td><td style="padding:2px 6px;text-align:right;padding-right:0">{{ doc.vm }}</td></tr>
+<tr style="border-bottom:1px solid #111418"><th scope="col" style="padding:4px 6px 4px 0;text-align:left;color:#4b5260;font-weight:700;padding-top:8px">Produkte</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-top:8px">Äq.</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-top:8px">n (theor.)</th><th scope="col" style="padding:4px 6px;text-align:right;color:#4b5260;font-weight:700;padding-top:8px;padding-right:0">m (theor.)</th></tr>
+<tr><th scope="row" style="padding:2px 6px 2px 0;text-align:left;font-weight:400;padding-bottom:4px">1-Phenylethanol</th><td></td><td style="padding:2px 6px;text-align:right;padding-bottom:4px">{{ doc.pn }}</td><td style="padding:2px 6px;text-align:right;padding-right:0;padding-bottom:4px">{{ doc.pm }}</td></tr>
+</tbody></table>
+</div>
+<p style="margin:5px 0 0;font-size:11.5px;text-align:left"><strong>Bedingungen:</strong> 0 °C → RT, 1 h, c = 0.20 mol/L</p>
+<p style="margin:3px 0 0;font-size:11.5px;font-style:italic;text-align:left">Ohne Gewähr, Sicherheitsdatenblätter prüfen.</p>
+</div>
+<p style="margin:8px 0 0;font-size:12.5px;color:#153a9f;font-weight:600;text-align:left">Beide Tabellen und der Reaktionspfeil bleiben in beide Richtungen synchron.</p>
+</div>
+</article>
+
+<article id="tabs" class="cd nl" style="grid-column:span 12">
+<div role="group" aria-label="Weitere Funktionen" style="display:flex;flex-wrap:wrap;gap:8px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4">
+<button class="tb" type="button" aria-pressed="{{ t.sel }}" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button>
+</sc-for>
+</div>
+
+<div style="margin-top:18px;min-height:400px">
+
+<div hidden="{{ hide.dreid }}">
+<div style="display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px;align-items:start">
+<div>
+<div class="kk">3D-MODUS</div>
+<h3>3D-Modus für komplexe Moleküle</h3>
+<p>Moleküle frei im Raum drehen, mit Tiefendarstellung. Makrozyklen, Ferrocen und andere Sandwichkomplexe werden sauber aufgebaut.</p>
+<ul class="ck">
+<li>Vorlagen für Metallocene und Sandwichkomplexe</li>
+<li>Cycloparaphenylene und Pillararene als 3D-Vorlagen</li>
+<li>Jederzeit zurück zur 2D-Zeichnung</li>
+</ul>
+</div>
+<div style="background:#f0f5fd;border:1px solid #dfe5f1;border-radius:12px;padding:16px;height:400px;box-sizing:border-box;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;min-height:0">
+<div style="flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ferrocen in räumlicher Darstellung: Eisen zwischen zwei Cyclopentadienyl-Ringen" style="display:block;width:100%;max-width:190px;height:auto" viewBox="-46.36067977499792 -73.51690705088303 93 148"><g><g class="molecule"><g><path d="M32.36,-49.95L20,-34.48L-20,-34.48L-32.36,-49.95L-32.36,-45.2L-20,-29.73L20,-29.73L32.36,-45.2Z" fill="#111418" stroke="#111418" stroke-width="1" stroke-linejoin="round"></path><path d="M-20,-34.48L-32.36,-49.95L0,-59.52L32.36,-49.95L20,-34.48Z" fill="none" stroke="#111418" stroke-width="1.67" stroke-linejoin="round"></path><ellipse cx="0" cy="-45.68" rx="22.46" ry="9.13" transform="rotate(0 0 -45.68)" fill="none" stroke="#111418" stroke-width="1.67"></ellipse></g><g><path d="M32.36,49.95L0,59.52L-32.36,49.95L-32.36,54.7L0,64.27L32.36,54.7Z" fill="#111418" stroke="#111418" stroke-width="1" stroke-linejoin="round"></path><path d="M-32.36,49.95L-20,34.48L20,34.48L32.36,49.95L0,59.52Z" fill="none" stroke="#111418" stroke-width="1.67" stroke-linejoin="round"></path><ellipse cx="0" cy="45.68" rx="22.46" ry="9.13" transform="rotate(0 0 45.68)" fill="none" stroke="#111418" stroke-width="1.67"></ellipse></g><line x1="0" y1="-13.34" x2="0" y2="-45.68" stroke="#111418" stroke-width="1.67" stroke-linecap="round"></line><line x1="0" y1="13.49" x2="0" y2="45.68" stroke="#111418" stroke-width="1.67" stroke-linecap="round"></line><g></g><g><text x="-16.22" y="9.95" font-family="Arial, &quot;Helvetica Neue&quot;, Helvetica, sans-serif" font-size="27.8" fill="#111418" style="white-space:pre">Fe</text></g></g></g></svg></div>
+<span style="font-size:13px;font-weight:600;text-align:center">Ferrocen</span></div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;min-height:0">
+<div style="flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center"><img src="/img/cpp8-ohne-fuellung.png" alt="[8]Cycloparaphenylen in räumlicher Darstellung" style="display:block;max-width:100%;max-height:300px;width:auto;height:auto"></div>
+<span style="font-size:13px;font-weight:600;text-align:center">[8]Cycloparaphenylen</span></div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;min-height:0">
+<div style="flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center"><img src="/img/pillar5-v2.png" alt="Pillar[5]aren in räumlicher Darstellung" style="display:block;max-width:100%;max-height:300px;width:auto;height:auto"></div>
+<span style="font-size:13px;font-weight:600;text-align:center">Pillar[5]aren</span></div>
+</div>
+</div>
+</div>
+
+<div hidden="{{ hide.cdxml }}">
+<div style="display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px;align-items:start">
+<div>
+<div class="kk">DATEIFORMATE</div>
+<h3>Deine Zeichnungen ziehen mit um</h3>
+<p>OpenMol öffnet vorhandene CDXML- und CDX-Dateien direkt und macht sie wieder bearbeitbar. Arbeiten andere mit etablierter Zeichensoftware weiter, gibst du ihnen deine Zeichnung als CDXML zurück. Auch die Ansatztabelle wird mitexportiert.</p>
+<ul class="ck">
+<li>CDXML- und CDX-Dateien öffnen, auch per Drag &amp; Drop</li>
+<li>In der bisherigen Software kopieren, in OpenMol einfügen: Die Zeichnung kommt bearbeitbar an</li>
+<li>Export als CDXML-Dokument im ACS-Stil</li>
+<li>Import auch per Name oder CAS-Nummer über PubChem</li>
+</ul>
+</div>
+<div style="background:#f0f5fd;border:1px solid #dfe5f1;border-radius:12px;padding:16px;min-height:300px;box-sizing:border-box;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start">
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:16px">
+<div class="kk">CDXML UND CDX → OPENMOL</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill">CDXML</span><span class="pill">CDX</span><span class="pill">Zwischenablage</span></div>
+<ul class="ck" style="font-size:13.5px;gap:4px">
+<li>Atome, Bindungen und Kürzel</li>
+<li>Texte, auch gedreht, und griechische Zeichen</li>
+<li>Reaktionspfeile, Plus-Zeichen und Elektronenpfeile</li>
+<li>Klammern, Formen, Kurven und eingebettete Bilder</li>
+<li>Stereogruppen, Deuterium und Tritium</li>
+<li>Ringfüllungen, Farben und der Stil des Dokuments</li>
+</ul>
+<p style="margin:10px 0 0;font-size:12.5px;color:#566079;text-align:left">Was sich nicht übertragen lässt, zählt OpenMol nach dem Öffnen auf.</p>
+</div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:16px">
+<div class="kk">OPENMOL → CDXML</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span class="pill">CDXML</span></div>
+<ul class="ck" style="font-size:13.5px;gap:4px">
+<li>Bindungslänge 14,4 pt im ACS-Stil</li>
+<li>Ringfüllungen bleiben Ringfüllungen</li>
+<li>Die Ansatztabelle kommt mit</li>
+</ul>
+<p style="margin:10px 0 0;font-size:12.5px;color:#566079;text-align:left">Eingebettete Bilder werden nicht exportiert, Farbverläufe werden einfarbig.</p>
+</div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:16px;grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px">
+<div class="kk" style="margin:0">WEITERE FORMATE</div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:#566079"><span class="pill">Molfile</span>öffnen und speichern<span class="pill" style="margin-left:6px">SMILES</span>lesen<span class="pill" style="margin-left:6px">SVG</span><span class="pill">PNG</span><span class="pill">PDF</span>exportieren</div>
+</div>
+<p style="grid-column:1 / -1;margin:4px 0 0;font-size:13px;text-align:left">Getestet mit Dateien aus älteren und neueren Versionen etablierter Zeichensoftware.</p>
+</div>
+</div>
+</div>
+
+
+<div hidden="{{ hide.addin }}">
+<div style="display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px;align-items:start">
+<div>
+<div class="kk">WORD UND POWERPOINT</div>
+<h3>Zusammenarbeiten über alle Betriebssysteme</h3>
+<p>Beim Kopieren aus OpenMol nach Word oder PowerPoint wandert die OpenMol-Datei mit. So haben alle im Team mit dem Office-Dokument automatisch auch die OpenMol-Datei. Mit dem Add-in lässt sich die Struktur auf jedem Betriebssystem wieder in OpenMol bearbeiten, ohne ihre Position im Office-Dokument zu verlieren.</p>
+<ul class="ck">
+<li>Kopierte OpenMol-Elemente tragen die Datei in sich und bleiben bearbeitbar</li>
+<li>Demnächst auch unter Linux und für LibreOffice</li>
+</ul>
+</div>
+<div style="background:#f0f5fd;border:1px solid #dfe5f1;border-radius:12px;padding:16px;min-height:300px;box-sizing:border-box;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start">
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:16px"><div class="kk">SO GEHT'S</div>
+<div style="margin-top:10px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;gap:12px;align-items:center"><span style="flex:none;width:28px;height:28px;border-radius:50%;background:#2f6be3;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center">1</span><span style="font-size:14px">Grafik in Word oder PowerPoint markieren</span></div>
+<div style="display:flex;gap:12px;align-items:center"><span style="flex:none;width:28px;height:28px;border-radius:50%;background:#2f6be3;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center">2</span><span style="font-size:14px">In OpenMol bearbeiten</span></div>
+<div style="display:flex;gap:12px;align-items:center"><span style="flex:none;width:28px;height:28px;border-radius:50%;background:#2f6be3;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center">3</span><span style="font-size:14px">Mit einem Klick zurück ins Dokument</span></div>
+</div></div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:16px"><div class="kk">VERFÜGBARKEIT</div>
+<table class="st" style="margin-top:6px;font-size:13.5px">
+<thead><tr><th scope="col"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Programm</span></th><th scope="col">Windows</th><th scope="col">macOS</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="font-weight:500;color:#0f1f4d;font-size:13.5px">Word-Add-in</th><td><span style="color:#2f6be3;font-weight:700" aria-hidden="true">✓</span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">verfügbar</span></td><td><span style="color:#2f6be3;font-weight:700" aria-hidden="true">✓</span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">verfügbar</span></td></tr>
+<tr><th scope="row" style="font-weight:500;color:#0f1f4d;font-size:13.5px;border-bottom:none">PowerPoint-Add-in</th><td style="border-bottom:none"><span style="color:#2f6be3;font-weight:700" aria-hidden="true">✓</span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">verfügbar</span></td><td style="border-bottom:none"><span style="color:#2f6be3;font-weight:700" aria-hidden="true">✓</span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">verfügbar</span></td></tr>
+</tbody></table></div>
+</div>
+</div>
+</div>
+
+<div hidden="{{ hide.ki }}">
+<div style="display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px;align-items:start">
+<div>
+<div class="kk">KI-STEUERUNG</div>
+<h3>Die KI-Anwendung deiner Wahl zeichnet mit</h3>
+<p>Über MCP steuert jede kompatible KI-Anwendung OpenMol: Strukturen und ganze Reaktionen zeichnen, aufräumen, Ansatztabellen anlegen und ausfüllen, die Zeichnung als Bild ansehen. Die Verbindung zwischen OpenMol und der KI-Anwendung läuft lokal auf dem eigenen Rechner.</p>
+<p>Gut für Skizzen von Geräten und Aufbauten, die du nicht von Hand zeichnen möchtest, etwa einen Rückflusskühler.</p>
+</div>
+<div style="background:#f0f5fd;border:1px solid #dfe5f1;border-radius:12px;padding:16px;min-height:300px;box-sizing:border-box">
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:10px;padding:18px">
+<div class="kk">BEISPIEL-ANFRAGE</div>
+<p style="margin:6px 0 0;font-size:15px;line-height:1.55;color:#0f1f4d">Zeichne die Suzuki-Kupplung von 4-Bromanisol mit Phenylboronsäure (Pd(PPh₃)₄, K₂CO₃, Dioxan/Wasser, 90 °C) und lege die Ansatztabelle für 1 mmol an.</p>
+<div style="margin-top:14px;padding-top:14px;border-top:1px solid #dfe5f1;display:flex;flex-direction:column;gap:6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:#153a9f"><span>✓ draw_reaction</span><span>✓ create_stoich_table</span><span>✓ set_stoich_row</span></div>
+<p style="margin:14px 0 0;font-size:13.5px;text-align:left">Reaktion und Ansatztabelle sind in OpenMol geöffnet und weiter bearbeitbar.</p>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="mehr" style="padding:16px 0 40px">
+<div class="wrap">
+<div style="background:#f6f8fc;border:1px solid #dfe5f1;border-radius:14px;padding:20px">
+<h2 class="sec" style="font-size:22px">Und alles, was ein Zeichenprogramm können muss</h2>
+<div class="nl" style="margin-top:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px">
+<div style="display:flex;gap:12px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"></path></svg></span>
+<div><h3 style="margin:0;font-size:15.5px;font-weight:600">Analyse</h3><p style="margin:4px 0 0;font-size:13.5px;line-height:1.45;color:#566079">Summenformel, Molmasse, exakte Masse, Elementaranalyse, cLogP, TPSA, Isotopenmuster und CIP-Konfiguration direkt an der Zeichnung.</p></div>
+</div>
+<div style="display:flex;gap:12px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 9h18M8 5v4"></path></svg></span>
+<div><h3 style="margin:0;font-size:15.5px;font-weight:600">Tabs und Seitenformate</h3><p style="margin:4px 0 0;font-size:13.5px;line-height:1.45;color:#566079">Mehrere Dokumente gleichzeitig, Seitenformate von A0 bis PowerPoint, vertraute Tastenkürzel und Hotkeys für schnelles Zeichnen.</p></div>
+</div>
+<div style="display:flex;gap:12px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"></path></svg></span>
+<div><h3 style="margin:0;font-size:15.5px;font-weight:600">Stilvorlagen</h3><p style="margin:4px 0 0;font-size:13.5px;line-height:1.45;color:#566079">Vorlagen für Standard, ACS 1996 und Präsentation sowie Vorlagen für Ringe, Aminosäuren, Zucker und bekannte Moleküle.</p></div>
+</div>
+<div style="display:flex;gap:12px">
+<span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#153a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"></path></svg></span>
+<div><h3 style="margin:0;font-size:15.5px;font-weight:600">Import per Name oder CAS</h3><p style="margin:4px 0 0;font-size:13.5px;line-height:1.45;color:#566079">Strukturen über PubChem einfügen, als SMILES oder Molfile übernehmen und als SVG, PNG oder PDF exportieren.</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="beispiele" style="padding:0 0 40px">
+<div class="wrap">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 32px;margin-bottom:18px">
+<h2 class="sec">Beispiele aus OpenMol</h2>
+<p style="margin:0;font-size:15px;color:#566079">Alle Zeichnungen auf dieser Seite wurden direkt in OpenMol erstellt und exportiert.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/suzuki-reaktion-v3.png" alt="Suzuki-Kupplung von 4-Bromanisol mit Phenylboronsäure" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">Suzuki-Kupplung</strong><span style="color:#566079"> · Reaktionsschema mit Bedingungen</span></figcaption>
+</figure>
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/synthese-zweistufig.png" alt="Zweistufige Synthese: Benzoesäure wird mit Methanol und Schwefelsäure zum Methylester und mit LiAlH4 zum Benzylalkohol" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">Mehrstufige Synthese</strong><span style="color:#566079"> · von der Säure zum Alkohol</span></figcaption>
+</figure>
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/ansatztabelle-v3.png" alt="Ansatztabelle mit GHS-Piktogrammen" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">Ansatztabelle mit GHS</strong><span style="color:#566079"> · CAS-Nummer, Piktogramme, Mengen</span></figcaption>
+</figure>
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/diels-alder-v2.png" alt="Diels-Alder-Reaktion von Butadien mit Maleinsäureanhydrid, rote Pfeile zeigen die Elektronenverschiebung" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">Diels-Alder-Reaktion</strong><span style="color:#566079"> · Butadien und Maleinsäureanhydrid</span></figcaption>
+</figure>
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/aspirin-v2.png" alt="Synthese von Acetylsalicylsäure (3) aus Salicylsäure (1) und Essigsäureanhydrid (2) mit Phosphorsäure, Ausbeute 95 %" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">Acetylsalicylsäure</strong><span style="color:#566079"> · typisches Praktikumsschema</span></figcaption>
+</figure>
+
+<figure style="margin:0;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+<div style="background:#fefdfe;padding:14px;height:150px;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><img src="/img/mechanismus-sn2-cyanid-v2.png" alt="SN2-Mechanismus mit Elektronenpfeilen: Cyanid greift Bromethan an" style="display:block;max-width:100%;max-height:100%;width:auto;height:auto"></div>
+<figcaption style="padding:9px 14px;border-top:1px solid #dfe5f1;background:#f6f8fc;font-size:13.5px"><strong style="font-weight:600">S<sub style="font-size:.75em">N</sub>2-Mechanismus</strong><span style="color:#566079"> · Pfeile für die Elektronenverschiebung</span></figcaption>
+</figure>
+
+</div>
+</div>
+</section>
+
+<section style="padding:0 0 40px">
+<div class="wrap">
+<div id="online" style="background:#153a9f;color:#fff;border-radius:14px;padding:28px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px">
+<div style="flex:1 1 420px;min-width:0">
+<h2 style="margin:0;font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:28px;line-height:1.15;letter-spacing:-0.015em;color:#fff">OpenMol direkt im Browser</h2>
+<p style="margin:10px 0 0;font-size:15.5px;line-height:1.5;color:#c9daf8;max-width:680px">Zum Ausprobieren und für unterwegs: Zeichne Strukturen und Reaktionen online, ganz ohne Installation. Deine Zeichnungen bleiben in deinem Browser.</p>
+</div>
+<a target="_blank" rel="noopener" title="Öffnet in einem neuen Tab" class="btn-c" href="/online/" style="flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:9px;background:#fd614b;color:#0f1f4d;font-weight:700;font-size:15px;text-decoration:none">OpenMol online starten</a>
+</div>
+</div>
+</section>
+
+<section style="padding:40px 0 48px;background:#f6f8fc;border-top:1px solid #dfe5f1;border-bottom:1px solid #dfe5f1">
+<div class="wrap" style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start">
+
+<div id="download">
+<h2 class="sec">OpenMol herunterladen</h2>
+<p style="margin:8px 0 0;font-size:15px;color:#566079">Die Desktop-Version läuft auf macOS und Windows. Eine Linux-Version sowie Apps für Android und iPad sind geplant.</p>
+<div style="margin-top:16px;display:flex;flex-direction:column;gap:10px">
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:12px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+<div><h3 style="margin:0;font-size:16px;font-weight:600">macOS</h3><p style="margin:2px 0 0;color:#566079;font-size:13px;line-height:1.4;text-align:left"><span data-om-release="mac">Aktuelle Version · für Macs mit Apple-Chip (M1 und neuer)</span></p></div>
+<a class="btn-p" href="https://github.com/monsproduction/OpenMol/releases/latest" data-om-download="mac" style="flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:9px;background:#2f6be3;color:#fff;font-weight:600;font-size:14px;text-decoration:none">Für macOS laden</a>
+</div>
+<div style="background:#fefdfe;border:1px solid #dfe5f1;border-radius:12px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+<div><h3 style="margin:0;font-size:16px;font-weight:600">Windows</h3><p style="margin:2px 0 0;color:#566079;font-size:13px;line-height:1.4;text-align:left"><span data-om-release="win">Aktuelle Version · für Windows</span></p></div>
+<a class="btn-p" href="https://github.com/monsproduction/OpenMol/releases/latest" data-om-download="win" style="flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:9px;background:#2f6be3;color:#fff;font-weight:600;font-size:14px;text-decoration:none">Für Windows laden</a>
+</div>
+</div>
+</div>
+
+<div id="faq">
+<h2 class="sec">Häufige Fragen</h2>
+<div style="margin-top:16px;background:#fefdfe;border:1px solid #dfe5f1;border-radius:12px;overflow:hidden">
+
+<div style="border-bottom:1px solid #dfe5f1">
+<h3 style="margin:0;font-size:15px;font-weight:600"><button class="fq" type="button" aria-expanded="{{ faq.o0 }}" onClick="{{ faq.t0 }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 18px;background:#fefdfe;border:none;color:#0f1f4d;font-size:15px;font-weight:600;text-align:left;cursor:pointer">Welche Dateiformate unterstützt OpenMol?<span aria-hidden="true" style="flex:none;font-size:20px;font-weight:400;color:#2f6be3;width:18px;text-align:center">{{ faq.s0 }}</span></button></h3>
+<p hidden="{{ faq.h0 }}" style="margin:0;padding:0 18px 14px;font-size:14px;color:#566079">OpenMol öffnet CDXML und CDX, speichert CDXML, öffnet und speichert Molfile, liest SMILES und exportiert SVG, PNG und PDF. Strukturen lassen sich außerdem per Name oder CAS-Nummer über PubChem einfügen.</p>
+</div>
+
+<div style="border-bottom:1px solid #dfe5f1">
+<h3 style="margin:0;font-size:15px;font-weight:600"><button class="fq" type="button" aria-expanded="{{ faq.o1 }}" onClick="{{ faq.t1 }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 18px;background:#fefdfe;border:none;color:#0f1f4d;font-size:15px;font-weight:600;text-align:left;cursor:pointer">Kann ich meine vorhandenen Zeichnungen weiterverwenden?<span aria-hidden="true" style="flex:none;font-size:20px;font-weight:400;color:#2f6be3;width:18px;text-align:center">{{ faq.s1 }}</span></button></h3>
+<p hidden="{{ faq.h1 }}" style="margin:0;padding:0 18px 14px;font-size:14px;color:#566079">Ja. OpenMol öffnet Dateien im CDXML- und CDX-Format, die viele Arbeitskreise seit Jahren nutzen, und speichert als CDXML. Zeichnungen aus etablierter Software lassen sich in der Desktop-App auch direkt über die Zwischenablage einfügen. OpenMol ist ein unabhängiges Projekt und steht in keiner Verbindung zu den Herstellern anderer Zeichenprogramme.</p>
+</div>
+
+<div style="border-bottom:1px solid #dfe5f1">
+<h3 style="margin:0;font-size:15px;font-weight:600"><button class="fq" type="button" aria-expanded="{{ faq.o2 }}" onClick="{{ faq.t2 }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 18px;background:#fefdfe;border:none;color:#0f1f4d;font-size:15px;font-weight:600;text-align:left;cursor:pointer">Auf welchen Systemen läuft OpenMol?<span aria-hidden="true" style="flex:none;font-size:20px;font-weight:400;color:#2f6be3;width:18px;text-align:center">{{ faq.s2 }}</span></button></h3>
+<p hidden="{{ faq.h2 }}" style="margin:0;padding:0 18px 14px;font-size:14px;color:#566079">Als Desktop-Programm auf macOS und Windows. Zusätzlich gibt es eine Online-Version, die direkt im Browser läuft.</p>
+</div>
+
+<div style="border-bottom:1px solid #dfe5f1">
+<h3 style="margin:0;font-size:15px;font-weight:600"><button class="fq" type="button" aria-expanded="{{ faq.o3 }}" onClick="{{ faq.t3 }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 18px;background:#fefdfe;border:none;color:#0f1f4d;font-size:15px;font-weight:600;text-align:left;cursor:pointer">Wie funktioniert die KI-Anbindung?<span aria-hidden="true" style="flex:none;font-size:20px;font-weight:400;color:#2f6be3;width:18px;text-align:center">{{ faq.s3 }}</span></button></h3>
+<p hidden="{{ faq.h3 }}" style="margin:0;padding:0 18px 14px;font-size:14px;color:#566079">OpenMol stellt eine MCP-Schnittstelle bereit. Jede kompatible KI-Anwendung kann darüber zeichnen, aufräumen und Ansatztabellen ausfüllen. Die Verbindung läuft lokal auf dem eigenen Rechner und wird in den Einstellungen eingeschaltet.</p>
+</div>
+
+<div style="border-bottom:1px solid #dfe5f1">
+<h3 style="margin:0;font-size:15px;font-weight:600"><button class="fq" type="button" aria-expanded="{{ faq.o4 }}" onClick="{{ faq.t4 }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 18px;background:#fefdfe;border:none;color:#0f1f4d;font-size:15px;font-weight:600;text-align:left;cursor:pointer">Wo liegen meine Dokumente?<span aria-hidden="true" style="flex:none;font-size:20px;font-weight:400;color:#2f6be3;width:18px;text-align:center">{{ faq.s4 }}</span></button></h3>
+<p hidden="{{ faq.h4 }}" style="margin:0;padding:0 18px 14px;font-size:14px;color:#566079">In der Desktop-Version liegen deine Dokumente lokal als .openmol-Dateien auf deinem Rechner. Ins Netz geht OpenMol nur für die Update-Suche und, wenn du die Online-Dienste einschaltest, für Abfragen per Name oder CAS-Nummer (PubChem, Wikidata).</p>
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer id="kontakt" style="background:#0f1f4d;color:#c9daf8">
+<div class="wrap" style="padding-top:28px;padding-bottom:28px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:32px;align-items:start">
+<div>
+<div style="display:flex;align-items:center;gap:10px;color:#fff">
+<svg width="28" height="28" viewBox="100 100 824 824" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ca6fa"></stop><stop offset="0.5" stop-color="#2f6be3"></stop><stop offset="1" stop-color="#153a9f"></stop></linearGradient></defs><rect x="100" y="100" width="824" height="824" rx="185" fill="url(#lgB)"></rect><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"><path d="M730 448 L730 662 L499 795 L268 662 L268 395 L499 261 L575 305" stroke-width="38"></path><path d="M499 383 L499 531 M499 531 L371 604 M499 531 L627 604" stroke-width="20"></path></g><g fill="#ffffff"><circle cx="499" cy="383" r="31"></circle><circle cx="499" cy="531" r="43"></circle><circle cx="371" cy="604" r="39"></circle><circle cx="627" cy="604" r="39"></circle><path d="M724 252 C731 301 751 319 802 326 C751 333 731 351 724 400 C717 351 697 333 646 326 C697 319 717 301 724 252 Z"></path></g></svg>
+<span style="font-size:18px;font-weight:600">OpenMol</span>
+</div>
+<p style="margin:12px 0 0;font-size:12.5px;line-height:1.55">OpenMol ist ein unabhängiges Projekt und steht in keiner Verbindung zu den Herstellern anderer Zeichenprogramme. CDXML und CDX nennen wir nur, um die Kompatibilität mit diesen Dateiformaten zu beschreiben.</p>
+</div>
+<div>
+<div style="font-size:11.5px;font-weight:600;letter-spacing:.06em;color:#fff">FRAGEN, FEHLER, WÜNSCHE?</div>
+<p style="margin:8px 0 0;font-size:13.5px;line-height:1.5">Rückmeldungen helfen, OpenMol besser zu machen. Schreib uns, was fehlt oder nicht wie erwartet funktioniert.</p>
+<p style="margin:8px 0 0;font-size:14px"><a class="fl" href="mailto:info@openmol.de" style="font-weight:600;color:#fff">info@openmol.de</a></p>
+</div>
+<nav aria-label="Fußzeile" style="display:flex;gap:32px;font-size:14px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:11.5px;font-weight:600;letter-spacing:.06em;color:#fff">PRODUKT</span>
+<a class="fl" href="#funktionen">Funktionen</a>
+<a class="fl" href="#beispiele">Beispiele</a>
+<a target="_blank" rel="noopener" title="Öffnet in einem neuen Tab" class="fl" href="/online/">Online-Version</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:11.5px;font-weight:600;letter-spacing:.06em;color:#fff">INFORMATION</span>
+<a class="fl" href="/impressum/">Impressum</a>
+<a class="fl" href="/datenschutz/">Datenschutz</a>
+<a class="fl" href="/en/" lang="en" hreflang="en">English</a>
+</div>
+</nav>
+</div>
+</footer>
+
+</div>
+</script>
+<script src="/js/seite.js"></script>
+<script>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const scale = st.scale ?? 1;
+    const eqK = st.eqK ?? 1;
+    const faqOpen = st.faq ?? 0;
+
+    const base = 'display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border-width:1.5px;border-style:solid;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;';
+    const on = 'background:#153a9f;color:#fff;border-color:#153a9f;';
+    const off = 'background:#fefdfe;color:#0f1f4d;border-color:#cfd8ea;';
+    const tab = st.tab ?? 'dreid';
+    const tabDefs = [
+      { id: 'dreid', label: '3D-Modus' },
+      { id: 'cdxml', label: 'CDXML und CDX' },
+      { id: 'addin', label: 'Word & PowerPoint' },
+      { id: 'ki', label: 'KI-Steuerung' }
+    ];
+    const tabs = tabDefs.map((t) => ({
+      label: t.label,
+      sel: t.id === tab,
+      style: base + 'min-height:38px;padding:0 18px;font-size:14px;' + (t.id === tab ? on : off),
+      pick: () => this.setState({ tab: t.id })
+    }));
+    const show = {};
+    const hide = {};
+    tabDefs.forEach((t) => { show[t.id] = t.id === tab; hide[t.id] = t.id !== tab; });
+
+    const fmt = (v, d) => v.toLocaleString('de-DE', { maximumFractionDigits: d });
+    const scales = [0.5, 1, 2, 5].map((s) => ({
+      label: fmt(s, 1) + ' mmol',
+      sel: s === scale,
+      style: base + (s === scale ? on : off),
+      pick: () => this.setState({ scale: s })
+    }));
+    const eqs = [0.5, 1, 1.5].map((q) => ({
+      label: fmt(q, 1) + ' Äq.',
+      sel: q === eqK,
+      style: base + (q === eqK ? on : off),
+      pick: () => this.setState({ eqK: q })
+    }));
+    const eqText = eqK.toFixed(1);
+    const stoff = [
+      { name: 'Acetophenon', M: 120.15, eq: 1 },
+      { name: 'NaBH₄', M: 37.83, eq: eqK }
+    ];
+    const rows = stoff.map((r) => {
+      const n = r.eq * scale;
+      const m = n * r.M;
+      return {
+        name: r.name,
+        eq: fmt(r.eq, 2),
+        n: fmt(n, 3) + ' mmol',
+        m: fmt(m, m < 100 ? 1 : 0) + ' mg'
+      };
+    });
+    // Ausgabe wie in OpenMol (Punkt als Dezimalzeichen, vier gültige Stellen)
+    const omN = (n) => n >= 1 ? n.toFixed(2) + ' mmol' : (n * 1000).toPrecision(4) + ' µmol';
+    const omM = (mg) => mg >= 1000 ? (mg / 1000).toFixed(2) + ' g' : mg.toPrecision(4) + ' mg';
+    const docRows = stoff.map((r, i) => ({
+      name: r.name,
+      eq: r.eq.toFixed(2) + ' Äq.',
+      w: i === 0 ? 700 : 400,
+      n: omN(r.eq * scale),
+      m: omM(r.eq * scale * r.M)
+    }));
+    const doc = {
+      v: (scale / 0.2).toFixed(2) + ' mL',
+      vm: omM(scale / 0.2 * 789),
+      pn: omN(scale),
+      pm: omM(scale * 122.17)
+    };
+
+    const faq = {};
+    for (let i = 0; i < 7; i++) {
+      faq['o' + i] = faqOpen === i;
+      faq['h' + i] = faqOpen !== i;
+      faq['s' + i] = faqOpen === i ? '–' : '+';
+      faq['t' + i] = () => this.setState({ faq: faqOpen === i ? -1 : i });
+    }
+
+    return { tabs, show, hide, scales, eqs, eqText, rows, docRows, doc, faq };
+  }
+}
+OpenMolSeite.mount(Component, document.getElementById('seite-vorlage').textContent.trim(), document.getElementById('seite'))
+OpenMolSeite.releases("monsproduction/OpenMol")
+OpenMolSeite.mailto()
+</script>
 </body>
 </html>
