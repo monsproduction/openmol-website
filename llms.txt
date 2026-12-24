@@ -1,6 +1,6 @@
 # OpenMol
 
-> OpenMol ist ein Zeichenprogramm für die Chemie: Moleküle, Reaktionen und Mechanismen bis zum fertigen Syntheseschema für eine Publikation. Es ist eine Desktop-App für macOS (Apple-Chip) und Windows, entwickelt von Alexander Tombrink (Universität Ulm), und wird kostenlos bereitgestellt. Die Tastenkürzel folgen den Gewohnheiten aus etablierter Zeichensoftware, Dateien im CDXML- und CDX-Format lassen sich öffnen. OpenMol ist ein unabhängiges Projekt und steht in keiner Verbindung zu den Herstellern anderer Zeichenprogramme.
+> OpenMol ist ein Zeichenprogramm für die Chemie: Moleküle, Reaktionen und Mechanismen bis zum fertigen Syntheseschema für eine Publikation. Es ist eine Desktop-App für macOS (Apple-Chip) und Windows, entwickelt von Alexander Tombrink, und wird kostenlos bereitgestellt. Die Tastenkürzel folgen den Gewohnheiten aus etablierter Zeichensoftware, Dateien im CDXML- und CDX-Format lassen sich öffnen. OpenMol ist ein unabhängiges Projekt und steht in keiner Verbindung zu den Herstellern anderer Zeichenprogramme.
 
 Diese Datei fasst zusammen, was OpenMol kann und was nicht.
 
